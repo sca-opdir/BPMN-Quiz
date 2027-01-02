@@ -70,3 +70,8 @@ document.getElementById('home').addEventListener('click',e=>{
 });
 export {FC,state,flashFilter,flashSetup,flashBegin,flashCounts,flashFlip,flashRate,flashMove,flashView,flashResult};
 export const ready=initFlash();
+
+// Confirm navigation away from an unfinished session.
+document.querySelectorAll('.site-nav a').forEach(a=>a.addEventListener('click',e=>{
+ if(state.screen==='flash'&&!confirm('Quitter cette série ? Votre progression actuelle sera perdue.'))e.preventDefault();
+}));

@@ -107,3 +107,8 @@ document.getElementById('home').addEventListener('click',e=>{
 });
 export {state,filtered,deckCount,homeView,begin,choose,grade,advance,isCorrect,resultView,questionView};
 export const ready=initQuiz();
+
+// Confirm navigation away from an unfinished session.
+document.querySelectorAll('.site-nav a').forEach(a=>a.addEventListener('click',e=>{
+ if(state.screen==='quiz'&&!confirm('Quitter cette série ? Votre progression actuelle sera perdue.'))e.preventDefault();
+}));
