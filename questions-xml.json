@@ -1,0 +1,3212 @@
+[
+  {
+    "id": "xml-1",
+    "track": "xml",
+    "level": "beginner",
+    "category": "Correspondances",
+    "prompt": "Quel élément graphique correspond à cet extrait XML ?",
+    "answer": "Tâche générique",
+    "wrong": [
+      "Tâche utilisateur",
+      "Tâche manuelle",
+      "Tâche de service"
+    ],
+    "explanation": "La balise task définit ce type d’activité.",
+    "ref": "§ 10.3",
+    "visual": null,
+    "xml": "<bpmn:task id=\"A\" />",
+    "solutionVisual": [
+      "task",
+      "task"
+    ]
+  },
+  {
+    "id": "xml-2",
+    "track": "xml",
+    "level": "beginner",
+    "category": "Correspondances",
+    "prompt": "Quel extrait XML décrit le symbole affiché ?",
+    "answer": "<bpmn:task id=\"A\" />",
+    "wrong": [
+      "<bpmn:userTask id=\"A\" />",
+      "<bpmn:manualTask id=\"A\" />",
+      "<bpmn:serviceTask id=\"A\" />"
+    ],
+    "explanation": "La balise task définit ce type d’activité.",
+    "ref": "§ 10.3",
+    "visual": [
+      "task",
+      "task"
+    ],
+    "xml": null,
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-3",
+    "track": "xml",
+    "level": "beginner",
+    "category": "Correspondances",
+    "prompt": "Quel élément graphique correspond à cet extrait XML ?",
+    "answer": "Tâche utilisateur",
+    "wrong": [
+      "Tâche générique",
+      "Tâche manuelle",
+      "Tâche de service"
+    ],
+    "explanation": "La balise userTask définit ce type d’activité.",
+    "ref": "§ 10.3",
+    "visual": null,
+    "xml": "<bpmn:userTask id=\"A\" />",
+    "solutionVisual": [
+      "task",
+      "user"
+    ]
+  },
+  {
+    "id": "xml-4",
+    "track": "xml",
+    "level": "beginner",
+    "category": "Correspondances",
+    "prompt": "Quel extrait XML décrit le symbole affiché ?",
+    "answer": "<bpmn:userTask id=\"A\" />",
+    "wrong": [
+      "<bpmn:task id=\"A\" />",
+      "<bpmn:manualTask id=\"A\" />",
+      "<bpmn:serviceTask id=\"A\" />"
+    ],
+    "explanation": "La balise userTask définit ce type d’activité.",
+    "ref": "§ 10.3",
+    "visual": [
+      "task",
+      "user"
+    ],
+    "xml": null,
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-5",
+    "track": "xml",
+    "level": "beginner",
+    "category": "Correspondances",
+    "prompt": "Quel élément graphique correspond à cet extrait XML ?",
+    "answer": "Tâche manuelle",
+    "wrong": [
+      "Tâche générique",
+      "Tâche utilisateur",
+      "Tâche de service"
+    ],
+    "explanation": "La balise manualTask définit ce type d’activité.",
+    "ref": "§ 10.3",
+    "visual": null,
+    "xml": "<bpmn:manualTask id=\"A\" />",
+    "solutionVisual": [
+      "task",
+      "manual"
+    ]
+  },
+  {
+    "id": "xml-6",
+    "track": "xml",
+    "level": "beginner",
+    "category": "Correspondances",
+    "prompt": "Quel extrait XML décrit le symbole affiché ?",
+    "answer": "<bpmn:manualTask id=\"A\" />",
+    "wrong": [
+      "<bpmn:task id=\"A\" />",
+      "<bpmn:userTask id=\"A\" />",
+      "<bpmn:serviceTask id=\"A\" />"
+    ],
+    "explanation": "La balise manualTask définit ce type d’activité.",
+    "ref": "§ 10.3",
+    "visual": [
+      "task",
+      "manual"
+    ],
+    "xml": null,
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-7",
+    "track": "xml",
+    "level": "beginner",
+    "category": "Correspondances",
+    "prompt": "Quel élément graphique correspond à cet extrait XML ?",
+    "answer": "Tâche de service",
+    "wrong": [
+      "Tâche générique",
+      "Tâche utilisateur",
+      "Tâche manuelle"
+    ],
+    "explanation": "La balise serviceTask définit ce type d’activité.",
+    "ref": "§ 10.3",
+    "visual": null,
+    "xml": "<bpmn:serviceTask id=\"A\" />",
+    "solutionVisual": [
+      "task",
+      "service"
+    ]
+  },
+  {
+    "id": "xml-8",
+    "track": "xml",
+    "level": "beginner",
+    "category": "Correspondances",
+    "prompt": "Quel extrait XML décrit le symbole affiché ?",
+    "answer": "<bpmn:serviceTask id=\"A\" />",
+    "wrong": [
+      "<bpmn:task id=\"A\" />",
+      "<bpmn:userTask id=\"A\" />",
+      "<bpmn:manualTask id=\"A\" />"
+    ],
+    "explanation": "La balise serviceTask définit ce type d’activité.",
+    "ref": "§ 10.3",
+    "visual": [
+      "task",
+      "service"
+    ],
+    "xml": null,
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-9",
+    "track": "xml",
+    "level": "beginner",
+    "category": "Correspondances",
+    "prompt": "Quel élément graphique correspond à cet extrait XML ?",
+    "answer": "Tâche d’envoi",
+    "wrong": [
+      "Tâche générique",
+      "Tâche utilisateur",
+      "Tâche manuelle"
+    ],
+    "explanation": "La balise sendTask définit ce type d’activité.",
+    "ref": "§ 10.3",
+    "visual": null,
+    "xml": "<bpmn:sendTask id=\"A\" />",
+    "solutionVisual": [
+      "task",
+      "send"
+    ]
+  },
+  {
+    "id": "xml-10",
+    "track": "xml",
+    "level": "beginner",
+    "category": "Correspondances",
+    "prompt": "Quel extrait XML décrit le symbole affiché ?",
+    "answer": "<bpmn:sendTask id=\"A\" />",
+    "wrong": [
+      "<bpmn:task id=\"A\" />",
+      "<bpmn:userTask id=\"A\" />",
+      "<bpmn:manualTask id=\"A\" />"
+    ],
+    "explanation": "La balise sendTask définit ce type d’activité.",
+    "ref": "§ 10.3",
+    "visual": [
+      "task",
+      "send"
+    ],
+    "xml": null,
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-11",
+    "track": "xml",
+    "level": "beginner",
+    "category": "Correspondances",
+    "prompt": "Quel élément graphique correspond à cet extrait XML ?",
+    "answer": "Tâche de réception",
+    "wrong": [
+      "Tâche générique",
+      "Tâche utilisateur",
+      "Tâche manuelle"
+    ],
+    "explanation": "La balise receiveTask définit ce type d’activité.",
+    "ref": "§ 10.3",
+    "visual": null,
+    "xml": "<bpmn:receiveTask id=\"A\" />",
+    "solutionVisual": [
+      "task",
+      "receive"
+    ]
+  },
+  {
+    "id": "xml-12",
+    "track": "xml",
+    "level": "beginner",
+    "category": "Correspondances",
+    "prompt": "Quel extrait XML décrit le symbole affiché ?",
+    "answer": "<bpmn:receiveTask id=\"A\" />",
+    "wrong": [
+      "<bpmn:task id=\"A\" />",
+      "<bpmn:userTask id=\"A\" />",
+      "<bpmn:manualTask id=\"A\" />"
+    ],
+    "explanation": "La balise receiveTask définit ce type d’activité.",
+    "ref": "§ 10.3",
+    "visual": [
+      "task",
+      "receive"
+    ],
+    "xml": null,
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-13",
+    "track": "xml",
+    "level": "beginner",
+    "category": "Correspondances",
+    "prompt": "Quel élément graphique correspond à cet extrait XML ?",
+    "answer": "Début simple",
+    "wrong": [
+      "Événement intermédiaire simple émis",
+      "Fin simple",
+      "Tâche générique"
+    ],
+    "explanation": "La balise startEvent détermine la position et le rôle de l’événement ; aucune définition de déclencheur n’est présente.",
+    "ref": "§ 10.5",
+    "visual": null,
+    "xml": "<bpmn:startEvent id=\"E\" />",
+    "solutionVisual": [
+      "event",
+      "none",
+      "start"
+    ]
+  },
+  {
+    "id": "xml-14",
+    "track": "xml",
+    "level": "beginner",
+    "category": "Correspondances",
+    "prompt": "Quel extrait XML décrit le symbole affiché ?",
+    "answer": "<bpmn:startEvent id=\"E\" />",
+    "wrong": [
+      "<bpmn:intermediateThrowEvent id=\"E\" />",
+      "<bpmn:endEvent id=\"E\" />",
+      "<bpmn:task id=\"A\" />"
+    ],
+    "explanation": "La balise startEvent détermine la position et le rôle de l’événement ; aucune définition de déclencheur n’est présente.",
+    "ref": "§ 10.5",
+    "visual": [
+      "event",
+      "none",
+      "start"
+    ],
+    "xml": null,
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-15",
+    "track": "xml",
+    "level": "beginner",
+    "category": "Correspondances",
+    "prompt": "Quel élément graphique correspond à cet extrait XML ?",
+    "answer": "Événement intermédiaire simple émis",
+    "wrong": [
+      "Début simple",
+      "Fin simple",
+      "Tâche générique"
+    ],
+    "explanation": "La balise intermediateThrowEvent détermine la position et le rôle de l’événement ; aucune définition de déclencheur n’est présente.",
+    "ref": "§ 10.5",
+    "visual": null,
+    "xml": "<bpmn:intermediateThrowEvent id=\"E\" />",
+    "solutionVisual": [
+      "event",
+      "none",
+      "throw"
+    ]
+  },
+  {
+    "id": "xml-16",
+    "track": "xml",
+    "level": "beginner",
+    "category": "Correspondances",
+    "prompt": "Quel extrait XML décrit le symbole affiché ?",
+    "answer": "<bpmn:intermediateThrowEvent id=\"E\" />",
+    "wrong": [
+      "<bpmn:startEvent id=\"E\" />",
+      "<bpmn:endEvent id=\"E\" />",
+      "<bpmn:task id=\"A\" />"
+    ],
+    "explanation": "La balise intermediateThrowEvent détermine la position et le rôle de l’événement ; aucune définition de déclencheur n’est présente.",
+    "ref": "§ 10.5",
+    "visual": [
+      "event",
+      "none",
+      "throw"
+    ],
+    "xml": null,
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-17",
+    "track": "xml",
+    "level": "beginner",
+    "category": "Correspondances",
+    "prompt": "Quel élément graphique correspond à cet extrait XML ?",
+    "answer": "Fin simple",
+    "wrong": [
+      "Début simple",
+      "Événement intermédiaire simple émis",
+      "Tâche générique"
+    ],
+    "explanation": "La balise endEvent détermine la position et le rôle de l’événement ; aucune définition de déclencheur n’est présente.",
+    "ref": "§ 10.5",
+    "visual": null,
+    "xml": "<bpmn:endEvent id=\"E\" />",
+    "solutionVisual": [
+      "event",
+      "none",
+      "end"
+    ]
+  },
+  {
+    "id": "xml-18",
+    "track": "xml",
+    "level": "beginner",
+    "category": "Correspondances",
+    "prompt": "Quel extrait XML décrit le symbole affiché ?",
+    "answer": "<bpmn:endEvent id=\"E\" />",
+    "wrong": [
+      "<bpmn:startEvent id=\"E\" />",
+      "<bpmn:intermediateThrowEvent id=\"E\" />",
+      "<bpmn:task id=\"A\" />"
+    ],
+    "explanation": "La balise endEvent détermine la position et le rôle de l’événement ; aucune définition de déclencheur n’est présente.",
+    "ref": "§ 10.5",
+    "visual": [
+      "event",
+      "none",
+      "end"
+    ],
+    "xml": null,
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-19",
+    "track": "xml",
+    "level": "beginner",
+    "category": "Correspondances",
+    "prompt": "Quel élément graphique correspond à cet extrait XML ?",
+    "answer": "Passerelle exclusive XOR",
+    "wrong": [
+      "Passerelle parallèle AND",
+      "Passerelle inclusive OR",
+      "Tâche générique"
+    ],
+    "explanation": "exclusiveGateway définit le type de routage, indépendamment des coordonnées du losange.",
+    "ref": "§ 10.6",
+    "visual": null,
+    "xml": "<bpmn:exclusiveGateway id=\"G\" />",
+    "solutionVisual": [
+      "gateway",
+      "xor"
+    ]
+  },
+  {
+    "id": "xml-20",
+    "track": "xml",
+    "level": "beginner",
+    "category": "Correspondances",
+    "prompt": "Quel extrait XML décrit le symbole affiché ?",
+    "answer": "<bpmn:exclusiveGateway id=\"G\" />",
+    "wrong": [
+      "<bpmn:parallelGateway id=\"G\" />",
+      "<bpmn:inclusiveGateway id=\"G\" />",
+      "<bpmn:task id=\"A\" />"
+    ],
+    "explanation": "exclusiveGateway définit le type de routage, indépendamment des coordonnées du losange.",
+    "ref": "§ 10.6",
+    "visual": [
+      "gateway",
+      "xor"
+    ],
+    "xml": null,
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-21",
+    "track": "xml",
+    "level": "beginner",
+    "category": "Correspondances",
+    "prompt": "Quel élément graphique correspond à cet extrait XML ?",
+    "answer": "Passerelle parallèle AND",
+    "wrong": [
+      "Passerelle exclusive XOR",
+      "Passerelle inclusive OR",
+      "Tâche générique"
+    ],
+    "explanation": "parallelGateway définit le type de routage, indépendamment des coordonnées du losange.",
+    "ref": "§ 10.6",
+    "visual": null,
+    "xml": "<bpmn:parallelGateway id=\"G\" />",
+    "solutionVisual": [
+      "gateway",
+      "and"
+    ]
+  },
+  {
+    "id": "xml-22",
+    "track": "xml",
+    "level": "beginner",
+    "category": "Correspondances",
+    "prompt": "Quel extrait XML décrit le symbole affiché ?",
+    "answer": "<bpmn:parallelGateway id=\"G\" />",
+    "wrong": [
+      "<bpmn:exclusiveGateway id=\"G\" />",
+      "<bpmn:inclusiveGateway id=\"G\" />",
+      "<bpmn:task id=\"A\" />"
+    ],
+    "explanation": "parallelGateway définit le type de routage, indépendamment des coordonnées du losange.",
+    "ref": "§ 10.6",
+    "visual": [
+      "gateway",
+      "and"
+    ],
+    "xml": null,
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-23",
+    "track": "xml",
+    "level": "beginner",
+    "category": "Correspondances",
+    "prompt": "Quel élément graphique correspond à cet extrait XML ?",
+    "answer": "Passerelle inclusive OR",
+    "wrong": [
+      "Passerelle exclusive XOR",
+      "Passerelle parallèle AND",
+      "Tâche générique"
+    ],
+    "explanation": "inclusiveGateway définit le type de routage, indépendamment des coordonnées du losange.",
+    "ref": "§ 10.6",
+    "visual": null,
+    "xml": "<bpmn:inclusiveGateway id=\"G\" />",
+    "solutionVisual": [
+      "gateway",
+      "or"
+    ]
+  },
+  {
+    "id": "xml-24",
+    "track": "xml",
+    "level": "beginner",
+    "category": "Correspondances",
+    "prompt": "Quel extrait XML décrit le symbole affiché ?",
+    "answer": "<bpmn:inclusiveGateway id=\"G\" />",
+    "wrong": [
+      "<bpmn:exclusiveGateway id=\"G\" />",
+      "<bpmn:parallelGateway id=\"G\" />",
+      "<bpmn:task id=\"A\" />"
+    ],
+    "explanation": "inclusiveGateway définit le type de routage, indépendamment des coordonnées du losange.",
+    "ref": "§ 10.6",
+    "visual": [
+      "gateway",
+      "or"
+    ],
+    "xml": null,
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-25",
+    "track": "xml",
+    "level": "beginner",
+    "category": "Correspondances",
+    "prompt": "Quel élément graphique correspond à cet extrait XML ?",
+    "answer": "Flux de séquence",
+    "wrong": [
+      "Flux de message",
+      "Tâche générique",
+      "Tâche utilisateur"
+    ],
+    "explanation": "sourceRef et targetRef relient les nœuds du flux de contrôle.",
+    "ref": "§ 8.4",
+    "visual": null,
+    "xml": "<bpmn:sequenceFlow id=\"F\" sourceRef=\"A\" targetRef=\"B\" />",
+    "solutionVisual": [
+      "line",
+      "seq"
+    ]
+  },
+  {
+    "id": "xml-26",
+    "track": "xml",
+    "level": "beginner",
+    "category": "Correspondances",
+    "prompt": "Quel extrait XML décrit le symbole affiché ?",
+    "answer": "<bpmn:sequenceFlow id=\"F\" sourceRef=\"A\" targetRef=\"B\" />",
+    "wrong": [
+      "<bpmn:messageFlow id=\"F\" sourceRef=\"P1\" targetRef=\"P2\" />",
+      "<bpmn:task id=\"A\" />",
+      "<bpmn:userTask id=\"A\" />"
+    ],
+    "explanation": "sourceRef et targetRef relient les nœuds du flux de contrôle.",
+    "ref": "§ 8.4",
+    "visual": [
+      "line",
+      "seq"
+    ],
+    "xml": null,
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-27",
+    "track": "xml",
+    "level": "beginner",
+    "category": "Correspondances",
+    "prompt": "Quel élément graphique correspond à cet extrait XML ?",
+    "answer": "Flux de message",
+    "wrong": [
+      "Flux de séquence",
+      "Tâche générique",
+      "Tâche utilisateur"
+    ],
+    "explanation": "messageFlow représente un échange entre participants distincts dans une collaboration.",
+    "ref": "§ 9.4",
+    "visual": null,
+    "xml": "<bpmn:messageFlow id=\"F\" sourceRef=\"P1\" targetRef=\"P2\" />",
+    "solutionVisual": [
+      "line",
+      "msg"
+    ]
+  },
+  {
+    "id": "xml-28",
+    "track": "xml",
+    "level": "beginner",
+    "category": "Correspondances",
+    "prompt": "Quel extrait XML décrit le symbole affiché ?",
+    "answer": "<bpmn:messageFlow id=\"F\" sourceRef=\"P1\" targetRef=\"P2\" />",
+    "wrong": [
+      "<bpmn:sequenceFlow id=\"F\" sourceRef=\"A\" targetRef=\"B\" />",
+      "<bpmn:task id=\"A\" />",
+      "<bpmn:userTask id=\"A\" />"
+    ],
+    "explanation": "messageFlow représente un échange entre participants distincts dans une collaboration.",
+    "ref": "§ 9.4",
+    "visual": [
+      "line",
+      "msg"
+    ],
+    "xml": null,
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-29",
+    "track": "xml",
+    "level": "beginner",
+    "category": "Correspondances",
+    "prompt": "Quel élément graphique correspond à cet extrait XML ?",
+    "answer": "Annotation textuelle",
+    "wrong": [
+      "Tâche générique",
+      "Tâche utilisateur",
+      "Tâche manuelle"
+    ],
+    "explanation": "textAnnotation apporte une information documentaire sans modifier les jetons.",
+    "ref": "§ 8.4",
+    "visual": null,
+    "xml": "<bpmn:textAnnotation id=\"N\"><bpmn:text>Information</bpmn:text></bpmn:textAnnotation>",
+    "solutionVisual": [
+      "annotation"
+    ]
+  },
+  {
+    "id": "xml-30",
+    "track": "xml",
+    "level": "beginner",
+    "category": "Correspondances",
+    "prompt": "Quel extrait XML décrit le symbole affiché ?",
+    "answer": "<bpmn:textAnnotation id=\"N\"><bpmn:text>Information</bpmn:text></bpmn:textAnnotation>",
+    "wrong": [
+      "<bpmn:task id=\"A\" />",
+      "<bpmn:userTask id=\"A\" />",
+      "<bpmn:manualTask id=\"A\" />"
+    ],
+    "explanation": "textAnnotation apporte une information documentaire sans modifier les jetons.",
+    "ref": "§ 8.4",
+    "visual": [
+      "annotation"
+    ],
+    "xml": null,
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-31",
+    "track": "xml",
+    "level": "intermediate",
+    "category": "Correspondances",
+    "prompt": "Quel élément graphique correspond à cet extrait XML ?",
+    "answer": "Tâche de script",
+    "wrong": [
+      "Tâche de règle métier",
+      "Début message",
+      "Message intermédiaire reçu"
+    ],
+    "explanation": "scriptTask identifie le type de travail. Les paramètres d’implémentation peuvent être précisés séparément.",
+    "ref": "§ 10.3",
+    "visual": null,
+    "xml": "<bpmn:scriptTask id=\"A\" />",
+    "solutionVisual": [
+      "task",
+      "script"
+    ]
+  },
+  {
+    "id": "xml-32",
+    "track": "xml",
+    "level": "intermediate",
+    "category": "Correspondances",
+    "prompt": "Quel extrait XML décrit le symbole affiché ?",
+    "answer": "<bpmn:scriptTask id=\"A\" />",
+    "wrong": [
+      "<bpmn:businessRuleTask id=\"A\" />",
+      "<bpmn:startEvent id=\"E\"><bpmn:messageEventDefinition /></bpmn:startEvent>",
+      "<bpmn:intermediateCatchEvent id=\"E\"><bpmn:messageEventDefinition /></bpmn:intermediateCatchEvent>"
+    ],
+    "explanation": "scriptTask identifie le type de travail. Les paramètres d’implémentation peuvent être précisés séparément.",
+    "ref": "§ 10.3",
+    "visual": [
+      "task",
+      "script"
+    ],
+    "xml": null,
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-33",
+    "track": "xml",
+    "level": "intermediate",
+    "category": "Correspondances",
+    "prompt": "Quel élément graphique correspond à cet extrait XML ?",
+    "answer": "Tâche de règle métier",
+    "wrong": [
+      "Tâche de script",
+      "Début message",
+      "Message intermédiaire reçu"
+    ],
+    "explanation": "businessRuleTask identifie le type de travail. Les paramètres d’implémentation peuvent être précisés séparément.",
+    "ref": "§ 10.3",
+    "visual": null,
+    "xml": "<bpmn:businessRuleTask id=\"A\" />",
+    "solutionVisual": [
+      "task",
+      "rule"
+    ]
+  },
+  {
+    "id": "xml-34",
+    "track": "xml",
+    "level": "intermediate",
+    "category": "Correspondances",
+    "prompt": "Quel extrait XML décrit le symbole affiché ?",
+    "answer": "<bpmn:businessRuleTask id=\"A\" />",
+    "wrong": [
+      "<bpmn:scriptTask id=\"A\" />",
+      "<bpmn:startEvent id=\"E\"><bpmn:messageEventDefinition /></bpmn:startEvent>",
+      "<bpmn:intermediateCatchEvent id=\"E\"><bpmn:messageEventDefinition /></bpmn:intermediateCatchEvent>"
+    ],
+    "explanation": "businessRuleTask identifie le type de travail. Les paramètres d’implémentation peuvent être précisés séparément.",
+    "ref": "§ 10.3",
+    "visual": [
+      "task",
+      "rule"
+    ],
+    "xml": null,
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-35",
+    "track": "xml",
+    "level": "intermediate",
+    "category": "Correspondances",
+    "prompt": "Quel élément graphique correspond à cet extrait XML ?",
+    "answer": "Début message",
+    "wrong": [
+      "Message intermédiaire reçu",
+      "Message intermédiaire émis",
+      "Fin message"
+    ],
+    "explanation": "startEvent fixe le rôle de l’événement ; messageEventDefinition précise sa nature.",
+    "ref": "§ 10.5",
+    "visual": null,
+    "xml": "<bpmn:startEvent id=\"E\"><bpmn:messageEventDefinition /></bpmn:startEvent>",
+    "solutionVisual": [
+      "event",
+      "msg",
+      "start"
+    ]
+  },
+  {
+    "id": "xml-36",
+    "track": "xml",
+    "level": "intermediate",
+    "category": "Correspondances",
+    "prompt": "Quel extrait XML décrit le symbole affiché ?",
+    "answer": "<bpmn:startEvent id=\"E\"><bpmn:messageEventDefinition /></bpmn:startEvent>",
+    "wrong": [
+      "<bpmn:intermediateCatchEvent id=\"E\"><bpmn:messageEventDefinition /></bpmn:intermediateCatchEvent>",
+      "<bpmn:intermediateThrowEvent id=\"E\"><bpmn:messageEventDefinition /></bpmn:intermediateThrowEvent>",
+      "<bpmn:endEvent id=\"E\"><bpmn:messageEventDefinition /></bpmn:endEvent>"
+    ],
+    "explanation": "startEvent fixe le rôle de l’événement ; messageEventDefinition précise sa nature.",
+    "ref": "§ 10.5",
+    "visual": [
+      "event",
+      "msg",
+      "start"
+    ],
+    "xml": null,
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-37",
+    "track": "xml",
+    "level": "intermediate",
+    "category": "Correspondances",
+    "prompt": "Quel élément graphique correspond à cet extrait XML ?",
+    "answer": "Message intermédiaire reçu",
+    "wrong": [
+      "Début message",
+      "Message intermédiaire émis",
+      "Fin message"
+    ],
+    "explanation": "intermediateCatchEvent fixe le rôle de l’événement ; messageEventDefinition précise sa nature.",
+    "ref": "§ 10.5",
+    "visual": null,
+    "xml": "<bpmn:intermediateCatchEvent id=\"E\"><bpmn:messageEventDefinition /></bpmn:intermediateCatchEvent>",
+    "solutionVisual": [
+      "event",
+      "msg",
+      "catch"
+    ]
+  },
+  {
+    "id": "xml-38",
+    "track": "xml",
+    "level": "intermediate",
+    "category": "Correspondances",
+    "prompt": "Quel extrait XML décrit le symbole affiché ?",
+    "answer": "<bpmn:intermediateCatchEvent id=\"E\"><bpmn:messageEventDefinition /></bpmn:intermediateCatchEvent>",
+    "wrong": [
+      "<bpmn:startEvent id=\"E\"><bpmn:messageEventDefinition /></bpmn:startEvent>",
+      "<bpmn:intermediateThrowEvent id=\"E\"><bpmn:messageEventDefinition /></bpmn:intermediateThrowEvent>",
+      "<bpmn:endEvent id=\"E\"><bpmn:messageEventDefinition /></bpmn:endEvent>"
+    ],
+    "explanation": "intermediateCatchEvent fixe le rôle de l’événement ; messageEventDefinition précise sa nature.",
+    "ref": "§ 10.5",
+    "visual": [
+      "event",
+      "msg",
+      "catch"
+    ],
+    "xml": null,
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-39",
+    "track": "xml",
+    "level": "intermediate",
+    "category": "Correspondances",
+    "prompt": "Quel élément graphique correspond à cet extrait XML ?",
+    "answer": "Message intermédiaire émis",
+    "wrong": [
+      "Début message",
+      "Message intermédiaire reçu",
+      "Fin message"
+    ],
+    "explanation": "intermediateThrowEvent fixe le rôle de l’événement ; messageEventDefinition précise sa nature.",
+    "ref": "§ 10.5",
+    "visual": null,
+    "xml": "<bpmn:intermediateThrowEvent id=\"E\"><bpmn:messageEventDefinition /></bpmn:intermediateThrowEvent>",
+    "solutionVisual": [
+      "event",
+      "msg",
+      "throw"
+    ]
+  },
+  {
+    "id": "xml-40",
+    "track": "xml",
+    "level": "intermediate",
+    "category": "Correspondances",
+    "prompt": "Quel extrait XML décrit le symbole affiché ?",
+    "answer": "<bpmn:intermediateThrowEvent id=\"E\"><bpmn:messageEventDefinition /></bpmn:intermediateThrowEvent>",
+    "wrong": [
+      "<bpmn:startEvent id=\"E\"><bpmn:messageEventDefinition /></bpmn:startEvent>",
+      "<bpmn:intermediateCatchEvent id=\"E\"><bpmn:messageEventDefinition /></bpmn:intermediateCatchEvent>",
+      "<bpmn:endEvent id=\"E\"><bpmn:messageEventDefinition /></bpmn:endEvent>"
+    ],
+    "explanation": "intermediateThrowEvent fixe le rôle de l’événement ; messageEventDefinition précise sa nature.",
+    "ref": "§ 10.5",
+    "visual": [
+      "event",
+      "msg",
+      "throw"
+    ],
+    "xml": null,
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-41",
+    "track": "xml",
+    "level": "intermediate",
+    "category": "Correspondances",
+    "prompt": "Quel élément graphique correspond à cet extrait XML ?",
+    "answer": "Fin message",
+    "wrong": [
+      "Début message",
+      "Message intermédiaire reçu",
+      "Message intermédiaire émis"
+    ],
+    "explanation": "endEvent fixe le rôle de l’événement ; messageEventDefinition précise sa nature.",
+    "ref": "§ 10.5",
+    "visual": null,
+    "xml": "<bpmn:endEvent id=\"E\"><bpmn:messageEventDefinition /></bpmn:endEvent>",
+    "solutionVisual": [
+      "event",
+      "msg",
+      "end"
+    ]
+  },
+  {
+    "id": "xml-42",
+    "track": "xml",
+    "level": "intermediate",
+    "category": "Correspondances",
+    "prompt": "Quel extrait XML décrit le symbole affiché ?",
+    "answer": "<bpmn:endEvent id=\"E\"><bpmn:messageEventDefinition /></bpmn:endEvent>",
+    "wrong": [
+      "<bpmn:startEvent id=\"E\"><bpmn:messageEventDefinition /></bpmn:startEvent>",
+      "<bpmn:intermediateCatchEvent id=\"E\"><bpmn:messageEventDefinition /></bpmn:intermediateCatchEvent>",
+      "<bpmn:intermediateThrowEvent id=\"E\"><bpmn:messageEventDefinition /></bpmn:intermediateThrowEvent>"
+    ],
+    "explanation": "endEvent fixe le rôle de l’événement ; messageEventDefinition précise sa nature.",
+    "ref": "§ 10.5",
+    "visual": [
+      "event",
+      "msg",
+      "end"
+    ],
+    "xml": null,
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-43",
+    "track": "xml",
+    "level": "intermediate",
+    "category": "Correspondances",
+    "prompt": "Quel élément graphique correspond à cet extrait XML ?",
+    "answer": "Début signal",
+    "wrong": [
+      "Début message",
+      "Message intermédiaire reçu",
+      "Message intermédiaire émis"
+    ],
+    "explanation": "startEvent fixe le rôle de l’événement ; signalEventDefinition précise sa nature.",
+    "ref": "§ 10.5",
+    "visual": null,
+    "xml": "<bpmn:startEvent id=\"E\"><bpmn:signalEventDefinition /></bpmn:startEvent>",
+    "solutionVisual": [
+      "event",
+      "signal",
+      "start"
+    ]
+  },
+  {
+    "id": "xml-44",
+    "track": "xml",
+    "level": "intermediate",
+    "category": "Correspondances",
+    "prompt": "Quel extrait XML décrit le symbole affiché ?",
+    "answer": "<bpmn:startEvent id=\"E\"><bpmn:signalEventDefinition /></bpmn:startEvent>",
+    "wrong": [
+      "<bpmn:startEvent id=\"E\"><bpmn:messageEventDefinition /></bpmn:startEvent>",
+      "<bpmn:intermediateCatchEvent id=\"E\"><bpmn:messageEventDefinition /></bpmn:intermediateCatchEvent>",
+      "<bpmn:intermediateThrowEvent id=\"E\"><bpmn:messageEventDefinition /></bpmn:intermediateThrowEvent>"
+    ],
+    "explanation": "startEvent fixe le rôle de l’événement ; signalEventDefinition précise sa nature.",
+    "ref": "§ 10.5",
+    "visual": [
+      "event",
+      "signal",
+      "start"
+    ],
+    "xml": null,
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-45",
+    "track": "xml",
+    "level": "intermediate",
+    "category": "Correspondances",
+    "prompt": "Quel élément graphique correspond à cet extrait XML ?",
+    "answer": "Signal intermédiaire reçu",
+    "wrong": [
+      "Début message",
+      "Message intermédiaire reçu",
+      "Message intermédiaire émis"
+    ],
+    "explanation": "intermediateCatchEvent fixe le rôle de l’événement ; signalEventDefinition précise sa nature.",
+    "ref": "§ 10.5",
+    "visual": null,
+    "xml": "<bpmn:intermediateCatchEvent id=\"E\"><bpmn:signalEventDefinition /></bpmn:intermediateCatchEvent>",
+    "solutionVisual": [
+      "event",
+      "signal",
+      "catch"
+    ]
+  },
+  {
+    "id": "xml-46",
+    "track": "xml",
+    "level": "intermediate",
+    "category": "Correspondances",
+    "prompt": "Quel extrait XML décrit le symbole affiché ?",
+    "answer": "<bpmn:intermediateCatchEvent id=\"E\"><bpmn:signalEventDefinition /></bpmn:intermediateCatchEvent>",
+    "wrong": [
+      "<bpmn:startEvent id=\"E\"><bpmn:messageEventDefinition /></bpmn:startEvent>",
+      "<bpmn:intermediateCatchEvent id=\"E\"><bpmn:messageEventDefinition /></bpmn:intermediateCatchEvent>",
+      "<bpmn:intermediateThrowEvent id=\"E\"><bpmn:messageEventDefinition /></bpmn:intermediateThrowEvent>"
+    ],
+    "explanation": "intermediateCatchEvent fixe le rôle de l’événement ; signalEventDefinition précise sa nature.",
+    "ref": "§ 10.5",
+    "visual": [
+      "event",
+      "signal",
+      "catch"
+    ],
+    "xml": null,
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-47",
+    "track": "xml",
+    "level": "intermediate",
+    "category": "Correspondances",
+    "prompt": "Quel élément graphique correspond à cet extrait XML ?",
+    "answer": "Signal intermédiaire émis",
+    "wrong": [
+      "Début message",
+      "Message intermédiaire reçu",
+      "Message intermédiaire émis"
+    ],
+    "explanation": "intermediateThrowEvent fixe le rôle de l’événement ; signalEventDefinition précise sa nature.",
+    "ref": "§ 10.5",
+    "visual": null,
+    "xml": "<bpmn:intermediateThrowEvent id=\"E\"><bpmn:signalEventDefinition /></bpmn:intermediateThrowEvent>",
+    "solutionVisual": [
+      "event",
+      "signal",
+      "throw"
+    ]
+  },
+  {
+    "id": "xml-48",
+    "track": "xml",
+    "level": "intermediate",
+    "category": "Correspondances",
+    "prompt": "Quel extrait XML décrit le symbole affiché ?",
+    "answer": "<bpmn:intermediateThrowEvent id=\"E\"><bpmn:signalEventDefinition /></bpmn:intermediateThrowEvent>",
+    "wrong": [
+      "<bpmn:startEvent id=\"E\"><bpmn:messageEventDefinition /></bpmn:startEvent>",
+      "<bpmn:intermediateCatchEvent id=\"E\"><bpmn:messageEventDefinition /></bpmn:intermediateCatchEvent>",
+      "<bpmn:intermediateThrowEvent id=\"E\"><bpmn:messageEventDefinition /></bpmn:intermediateThrowEvent>"
+    ],
+    "explanation": "intermediateThrowEvent fixe le rôle de l’événement ; signalEventDefinition précise sa nature.",
+    "ref": "§ 10.5",
+    "visual": [
+      "event",
+      "signal",
+      "throw"
+    ],
+    "xml": null,
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-49",
+    "track": "xml",
+    "level": "intermediate",
+    "category": "Correspondances",
+    "prompt": "Quel élément graphique correspond à cet extrait XML ?",
+    "answer": "Fin signal",
+    "wrong": [
+      "Début message",
+      "Message intermédiaire reçu",
+      "Message intermédiaire émis"
+    ],
+    "explanation": "endEvent fixe le rôle de l’événement ; signalEventDefinition précise sa nature.",
+    "ref": "§ 10.5",
+    "visual": null,
+    "xml": "<bpmn:endEvent id=\"E\"><bpmn:signalEventDefinition /></bpmn:endEvent>",
+    "solutionVisual": [
+      "event",
+      "signal",
+      "end"
+    ]
+  },
+  {
+    "id": "xml-50",
+    "track": "xml",
+    "level": "intermediate",
+    "category": "Correspondances",
+    "prompt": "Quel extrait XML décrit le symbole affiché ?",
+    "answer": "<bpmn:endEvent id=\"E\"><bpmn:signalEventDefinition /></bpmn:endEvent>",
+    "wrong": [
+      "<bpmn:startEvent id=\"E\"><bpmn:messageEventDefinition /></bpmn:startEvent>",
+      "<bpmn:intermediateCatchEvent id=\"E\"><bpmn:messageEventDefinition /></bpmn:intermediateCatchEvent>",
+      "<bpmn:intermediateThrowEvent id=\"E\"><bpmn:messageEventDefinition /></bpmn:intermediateThrowEvent>"
+    ],
+    "explanation": "endEvent fixe le rôle de l’événement ; signalEventDefinition précise sa nature.",
+    "ref": "§ 10.5",
+    "visual": [
+      "event",
+      "signal",
+      "end"
+    ],
+    "xml": null,
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-51",
+    "track": "xml",
+    "level": "intermediate",
+    "category": "Correspondances",
+    "prompt": "Quel élément graphique correspond à cet extrait XML ?",
+    "answer": "Multi-instance séquentielle",
+    "wrong": [
+      "Multi-instance parallèle",
+      "Boucle standard",
+      "Tâche de script"
+    ],
+    "explanation": "isSequential=\"true\" détermine le mode d’exécution des instances.",
+    "ref": "§ 10.3.8",
+    "visual": null,
+    "xml": "<bpmn:task id=\"A\"><bpmn:multiInstanceLoopCharacteristics isSequential=\"true\" /></bpmn:task>",
+    "solutionVisual": [
+      "task",
+      "miseq"
+    ]
+  },
+  {
+    "id": "xml-52",
+    "track": "xml",
+    "level": "intermediate",
+    "category": "Correspondances",
+    "prompt": "Quel extrait XML décrit le symbole affiché ?",
+    "answer": "<bpmn:task id=\"A\"><bpmn:multiInstanceLoopCharacteristics isSequential=\"true\" /></bpmn:task>",
+    "wrong": [
+      "<bpmn:task id=\"A\"><bpmn:multiInstanceLoopCharacteristics isSequential=\"false\" /></bpmn:task>",
+      "<bpmn:task id=\"A\"><bpmn:standardLoopCharacteristics /></bpmn:task>",
+      "<bpmn:scriptTask id=\"A\" />"
+    ],
+    "explanation": "isSequential=\"true\" détermine le mode d’exécution des instances.",
+    "ref": "§ 10.3.8",
+    "visual": [
+      "task",
+      "miseq"
+    ],
+    "xml": null,
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-53",
+    "track": "xml",
+    "level": "intermediate",
+    "category": "Correspondances",
+    "prompt": "Quel élément graphique correspond à cet extrait XML ?",
+    "answer": "Multi-instance parallèle",
+    "wrong": [
+      "Multi-instance séquentielle",
+      "Boucle standard",
+      "Tâche de script"
+    ],
+    "explanation": "isSequential=\"false\" détermine le mode d’exécution des instances.",
+    "ref": "§ 10.3.8",
+    "visual": null,
+    "xml": "<bpmn:task id=\"A\"><bpmn:multiInstanceLoopCharacteristics isSequential=\"false\" /></bpmn:task>",
+    "solutionVisual": [
+      "task",
+      "mipar"
+    ]
+  },
+  {
+    "id": "xml-54",
+    "track": "xml",
+    "level": "intermediate",
+    "category": "Correspondances",
+    "prompt": "Quel extrait XML décrit le symbole affiché ?",
+    "answer": "<bpmn:task id=\"A\"><bpmn:multiInstanceLoopCharacteristics isSequential=\"false\" /></bpmn:task>",
+    "wrong": [
+      "<bpmn:task id=\"A\"><bpmn:multiInstanceLoopCharacteristics isSequential=\"true\" /></bpmn:task>",
+      "<bpmn:task id=\"A\"><bpmn:standardLoopCharacteristics /></bpmn:task>",
+      "<bpmn:scriptTask id=\"A\" />"
+    ],
+    "explanation": "isSequential=\"false\" détermine le mode d’exécution des instances.",
+    "ref": "§ 10.3.8",
+    "visual": [
+      "task",
+      "mipar"
+    ],
+    "xml": null,
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-55",
+    "track": "xml",
+    "level": "intermediate",
+    "category": "Correspondances",
+    "prompt": "Quel élément graphique correspond à cet extrait XML ?",
+    "answer": "Boucle standard",
+    "wrong": [
+      "Multi-instance séquentielle",
+      "Multi-instance parallèle",
+      "Tâche de script"
+    ],
+    "explanation": "standardLoopCharacteristics décrit une répétition selon une condition, et non une collection d’instances.",
+    "ref": "§ 10.3.8",
+    "visual": null,
+    "xml": "<bpmn:task id=\"A\"><bpmn:standardLoopCharacteristics /></bpmn:task>",
+    "solutionVisual": [
+      "task",
+      "loop"
+    ]
+  },
+  {
+    "id": "xml-56",
+    "track": "xml",
+    "level": "intermediate",
+    "category": "Correspondances",
+    "prompt": "Quel extrait XML décrit le symbole affiché ?",
+    "answer": "<bpmn:task id=\"A\"><bpmn:standardLoopCharacteristics /></bpmn:task>",
+    "wrong": [
+      "<bpmn:task id=\"A\"><bpmn:multiInstanceLoopCharacteristics isSequential=\"true\" /></bpmn:task>",
+      "<bpmn:task id=\"A\"><bpmn:multiInstanceLoopCharacteristics isSequential=\"false\" /></bpmn:task>",
+      "<bpmn:scriptTask id=\"A\" />"
+    ],
+    "explanation": "standardLoopCharacteristics décrit une répétition selon une condition, et non une collection d’instances.",
+    "ref": "§ 10.3.8",
+    "visual": [
+      "task",
+      "loop"
+    ],
+    "xml": null,
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-57",
+    "track": "xml",
+    "level": "intermediate",
+    "category": "Correspondances",
+    "prompt": "Quel élément graphique correspond à cet extrait XML ?",
+    "answer": "Timer intermédiaire reçu",
+    "wrong": [
+      "Début message",
+      "Message intermédiaire reçu",
+      "Message intermédiaire émis"
+    ],
+    "explanation": "timeDuration peut contenir une durée ISO 8601 ; P7D signifie sept jours.",
+    "ref": "§ 10.5",
+    "visual": null,
+    "xml": "<bpmn:intermediateCatchEvent id=\"E\"><bpmn:timerEventDefinition><bpmn:timeDuration>P7D</bpmn:timeDuration></bpmn:timerEventDefinition></bpmn:intermediateCatchEvent>",
+    "solutionVisual": [
+      "event",
+      "timer",
+      "catch"
+    ]
+  },
+  {
+    "id": "xml-58",
+    "track": "xml",
+    "level": "intermediate",
+    "category": "Correspondances",
+    "prompt": "Quel extrait XML décrit le symbole affiché ?",
+    "answer": "<bpmn:intermediateCatchEvent id=\"E\"><bpmn:timerEventDefinition><bpmn:timeDuration>P7D</bpmn:timeDuration></bpmn:timerEventDefinition></bpmn:intermediateCatchEvent>",
+    "wrong": [
+      "<bpmn:startEvent id=\"E\"><bpmn:messageEventDefinition /></bpmn:startEvent>",
+      "<bpmn:intermediateCatchEvent id=\"E\"><bpmn:messageEventDefinition /></bpmn:intermediateCatchEvent>",
+      "<bpmn:intermediateThrowEvent id=\"E\"><bpmn:messageEventDefinition /></bpmn:intermediateThrowEvent>"
+    ],
+    "explanation": "timeDuration peut contenir une durée ISO 8601 ; P7D signifie sept jours.",
+    "ref": "§ 10.5",
+    "visual": [
+      "event",
+      "timer",
+      "catch"
+    ],
+    "xml": null,
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-59",
+    "track": "xml",
+    "level": "intermediate",
+    "category": "Correspondances",
+    "prompt": "Quel élément graphique correspond à cet extrait XML ?",
+    "answer": "Objet de données collection",
+    "wrong": [
+      "Tâche de script",
+      "Tâche de règle métier",
+      "Début message"
+    ],
+    "explanation": "isCollection indique une collection ; la représentation graphique utilise une référence à l’objet de données.",
+    "ref": "§ 10.4",
+    "visual": null,
+    "xml": "<bpmn:dataObject id=\"D\" isCollection=\"true\" />",
+    "solutionVisual": [
+      "doc",
+      "collection"
+    ]
+  },
+  {
+    "id": "xml-60",
+    "track": "xml",
+    "level": "intermediate",
+    "category": "Correspondances",
+    "prompt": "Quel extrait XML décrit le symbole affiché ?",
+    "answer": "<bpmn:dataObject id=\"D\" isCollection=\"true\" />",
+    "wrong": [
+      "<bpmn:scriptTask id=\"A\" />",
+      "<bpmn:businessRuleTask id=\"A\" />",
+      "<bpmn:startEvent id=\"E\"><bpmn:messageEventDefinition /></bpmn:startEvent>"
+    ],
+    "explanation": "isCollection indique une collection ; la représentation graphique utilise une référence à l’objet de données.",
+    "ref": "§ 10.4",
+    "visual": [
+      "doc",
+      "collection"
+    ],
+    "xml": null,
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-61",
+    "track": "xml",
+    "level": "expert",
+    "category": "Correspondances",
+    "prompt": "Quel élément graphique correspond à cet extrait XML ?",
+    "answer": "Fin erreur",
+    "wrong": [
+      "Fin escalade",
+      "Fin compensation",
+      "Fin signal"
+    ],
+    "explanation": "La fin contient errorEventDefinition : elle émet le résultat correspondant.",
+    "ref": "§ 10.5",
+    "visual": null,
+    "xml": "<bpmn:endEvent id=\"E\"><bpmn:errorEventDefinition /></bpmn:endEvent>",
+    "solutionVisual": [
+      "event",
+      "error",
+      "end"
+    ]
+  },
+  {
+    "id": "xml-62",
+    "track": "xml",
+    "level": "expert",
+    "category": "Correspondances",
+    "prompt": "Quel extrait XML décrit le symbole affiché ?",
+    "answer": "<bpmn:endEvent id=\"E\"><bpmn:errorEventDefinition /></bpmn:endEvent>",
+    "wrong": [
+      "<bpmn:endEvent id=\"E\"><bpmn:escalationEventDefinition /></bpmn:endEvent>",
+      "<bpmn:endEvent id=\"E\"><bpmn:compensateEventDefinition /></bpmn:endEvent>",
+      "<bpmn:endEvent id=\"E\"><bpmn:signalEventDefinition /></bpmn:endEvent>"
+    ],
+    "explanation": "La fin contient errorEventDefinition : elle émet le résultat correspondant.",
+    "ref": "§ 10.5",
+    "visual": [
+      "event",
+      "error",
+      "end"
+    ],
+    "xml": null,
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-63",
+    "track": "xml",
+    "level": "expert",
+    "category": "Correspondances",
+    "prompt": "Quel élément graphique correspond à cet extrait XML ?",
+    "answer": "Fin escalade",
+    "wrong": [
+      "Fin erreur",
+      "Fin compensation",
+      "Fin signal"
+    ],
+    "explanation": "La fin contient escalationEventDefinition : elle émet le résultat correspondant.",
+    "ref": "§ 10.5",
+    "visual": null,
+    "xml": "<bpmn:endEvent id=\"E\"><bpmn:escalationEventDefinition /></bpmn:endEvent>",
+    "solutionVisual": [
+      "event",
+      "escalation",
+      "end"
+    ]
+  },
+  {
+    "id": "xml-64",
+    "track": "xml",
+    "level": "expert",
+    "category": "Correspondances",
+    "prompt": "Quel extrait XML décrit le symbole affiché ?",
+    "answer": "<bpmn:endEvent id=\"E\"><bpmn:escalationEventDefinition /></bpmn:endEvent>",
+    "wrong": [
+      "<bpmn:endEvent id=\"E\"><bpmn:errorEventDefinition /></bpmn:endEvent>",
+      "<bpmn:endEvent id=\"E\"><bpmn:compensateEventDefinition /></bpmn:endEvent>",
+      "<bpmn:endEvent id=\"E\"><bpmn:signalEventDefinition /></bpmn:endEvent>"
+    ],
+    "explanation": "La fin contient escalationEventDefinition : elle émet le résultat correspondant.",
+    "ref": "§ 10.5",
+    "visual": [
+      "event",
+      "escalation",
+      "end"
+    ],
+    "xml": null,
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-65",
+    "track": "xml",
+    "level": "expert",
+    "category": "Correspondances",
+    "prompt": "Quel élément graphique correspond à cet extrait XML ?",
+    "answer": "Fin compensation",
+    "wrong": [
+      "Fin erreur",
+      "Fin escalade",
+      "Fin signal"
+    ],
+    "explanation": "La fin contient compensateEventDefinition : elle émet le résultat correspondant.",
+    "ref": "§ 10.5",
+    "visual": null,
+    "xml": "<bpmn:endEvent id=\"E\"><bpmn:compensateEventDefinition /></bpmn:endEvent>",
+    "solutionVisual": [
+      "event",
+      "comp",
+      "end"
+    ]
+  },
+  {
+    "id": "xml-66",
+    "track": "xml",
+    "level": "expert",
+    "category": "Correspondances",
+    "prompt": "Quel extrait XML décrit le symbole affiché ?",
+    "answer": "<bpmn:endEvent id=\"E\"><bpmn:compensateEventDefinition /></bpmn:endEvent>",
+    "wrong": [
+      "<bpmn:endEvent id=\"E\"><bpmn:errorEventDefinition /></bpmn:endEvent>",
+      "<bpmn:endEvent id=\"E\"><bpmn:escalationEventDefinition /></bpmn:endEvent>",
+      "<bpmn:endEvent id=\"E\"><bpmn:signalEventDefinition /></bpmn:endEvent>"
+    ],
+    "explanation": "La fin contient compensateEventDefinition : elle émet le résultat correspondant.",
+    "ref": "§ 10.5",
+    "visual": [
+      "event",
+      "comp",
+      "end"
+    ],
+    "xml": null,
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-67",
+    "track": "xml",
+    "level": "expert",
+    "category": "Correspondances",
+    "prompt": "Quel élément graphique correspond à cet extrait XML ?",
+    "answer": "Fin signal",
+    "wrong": [
+      "Fin erreur",
+      "Fin escalade",
+      "Fin compensation"
+    ],
+    "explanation": "La fin contient signalEventDefinition : elle émet le résultat correspondant.",
+    "ref": "§ 10.5",
+    "visual": null,
+    "xml": "<bpmn:endEvent id=\"E\"><bpmn:signalEventDefinition /></bpmn:endEvent>",
+    "solutionVisual": [
+      "event",
+      "signal",
+      "end"
+    ]
+  },
+  {
+    "id": "xml-68",
+    "track": "xml",
+    "level": "expert",
+    "category": "Correspondances",
+    "prompt": "Quel extrait XML décrit le symbole affiché ?",
+    "answer": "<bpmn:endEvent id=\"E\"><bpmn:signalEventDefinition /></bpmn:endEvent>",
+    "wrong": [
+      "<bpmn:endEvent id=\"E\"><bpmn:errorEventDefinition /></bpmn:endEvent>",
+      "<bpmn:endEvent id=\"E\"><bpmn:escalationEventDefinition /></bpmn:endEvent>",
+      "<bpmn:endEvent id=\"E\"><bpmn:compensateEventDefinition /></bpmn:endEvent>"
+    ],
+    "explanation": "La fin contient signalEventDefinition : elle émet le résultat correspondant.",
+    "ref": "§ 10.5",
+    "visual": [
+      "event",
+      "signal",
+      "end"
+    ],
+    "xml": null,
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-69",
+    "track": "xml",
+    "level": "expert",
+    "category": "Correspondances",
+    "prompt": "Quel élément graphique correspond à cet extrait XML ?",
+    "answer": "Fin Terminate",
+    "wrong": [
+      "Fin erreur",
+      "Fin escalade",
+      "Fin compensation"
+    ],
+    "explanation": "terminateEventDefinition indique l’arrêt des activités et jetons actifs dans le périmètre.",
+    "ref": "§ 10.5",
+    "visual": null,
+    "xml": "<bpmn:endEvent id=\"E\"><bpmn:terminateEventDefinition /></bpmn:endEvent>",
+    "solutionVisual": [
+      "event",
+      "terminate",
+      "end"
+    ]
+  },
+  {
+    "id": "xml-70",
+    "track": "xml",
+    "level": "expert",
+    "category": "Correspondances",
+    "prompt": "Quel extrait XML décrit le symbole affiché ?",
+    "answer": "<bpmn:endEvent id=\"E\"><bpmn:terminateEventDefinition /></bpmn:endEvent>",
+    "wrong": [
+      "<bpmn:endEvent id=\"E\"><bpmn:errorEventDefinition /></bpmn:endEvent>",
+      "<bpmn:endEvent id=\"E\"><bpmn:escalationEventDefinition /></bpmn:endEvent>",
+      "<bpmn:endEvent id=\"E\"><bpmn:compensateEventDefinition /></bpmn:endEvent>"
+    ],
+    "explanation": "terminateEventDefinition indique l’arrêt des activités et jetons actifs dans le périmètre.",
+    "ref": "§ 10.5",
+    "visual": [
+      "event",
+      "terminate",
+      "end"
+    ],
+    "xml": null,
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-71",
+    "track": "xml",
+    "level": "expert",
+    "category": "Correspondances",
+    "prompt": "Quel élément graphique correspond à cet extrait XML ?",
+    "answer": "Fin Cancel",
+    "wrong": [
+      "Fin erreur",
+      "Fin escalade",
+      "Fin compensation"
+    ],
+    "explanation": "cancelEventDefinition est réservé à un contexte transactionnel.",
+    "ref": "§ 10.5 ; 10.7",
+    "visual": null,
+    "xml": "<bpmn:endEvent id=\"E\"><bpmn:cancelEventDefinition /></bpmn:endEvent>",
+    "solutionVisual": [
+      "event",
+      "cancel",
+      "end"
+    ]
+  },
+  {
+    "id": "xml-72",
+    "track": "xml",
+    "level": "expert",
+    "category": "Correspondances",
+    "prompt": "Quel extrait XML décrit le symbole affiché ?",
+    "answer": "<bpmn:endEvent id=\"E\"><bpmn:cancelEventDefinition /></bpmn:endEvent>",
+    "wrong": [
+      "<bpmn:endEvent id=\"E\"><bpmn:errorEventDefinition /></bpmn:endEvent>",
+      "<bpmn:endEvent id=\"E\"><bpmn:escalationEventDefinition /></bpmn:endEvent>",
+      "<bpmn:endEvent id=\"E\"><bpmn:compensateEventDefinition /></bpmn:endEvent>"
+    ],
+    "explanation": "cancelEventDefinition est réservé à un contexte transactionnel.",
+    "ref": "§ 10.5 ; 10.7",
+    "visual": [
+      "event",
+      "cancel",
+      "end"
+    ],
+    "xml": null,
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-73",
+    "track": "xml",
+    "level": "expert",
+    "category": "Correspondances",
+    "prompt": "Quel élément graphique correspond à cet extrait XML ?",
+    "answer": "Timer de bordure interruptif",
+    "wrong": [
+      "Timer de bordure non interruptif",
+      "Message de bordure interruptif",
+      "Message de bordure non interruptif"
+    ],
+    "explanation": "attachedToRef désigne l’activité surveillée ; cancelActivity précise si elle est interrompue.",
+    "ref": "§ 10.5.4",
+    "visual": null,
+    "xml": "<bpmn:boundaryEvent id=\"E\" attachedToRef=\"A\" cancelActivity=\"true\"><bpmn:timerEventDefinition /></bpmn:boundaryEvent>",
+    "solutionVisual": [
+      "boundary",
+      "timer",
+      "boundary",
+      false
+    ]
+  },
+  {
+    "id": "xml-74",
+    "track": "xml",
+    "level": "expert",
+    "category": "Correspondances",
+    "prompt": "Quel extrait XML décrit le symbole affiché ?",
+    "answer": "<bpmn:boundaryEvent id=\"E\" attachedToRef=\"A\" cancelActivity=\"true\"><bpmn:timerEventDefinition /></bpmn:boundaryEvent>",
+    "wrong": [
+      "<bpmn:boundaryEvent id=\"E\" attachedToRef=\"A\" cancelActivity=\"false\"><bpmn:timerEventDefinition /></bpmn:boundaryEvent>",
+      "<bpmn:boundaryEvent id=\"E\" attachedToRef=\"A\" cancelActivity=\"true\"><bpmn:messageEventDefinition /></bpmn:boundaryEvent>",
+      "<bpmn:boundaryEvent id=\"E\" attachedToRef=\"A\" cancelActivity=\"false\"><bpmn:messageEventDefinition /></bpmn:boundaryEvent>"
+    ],
+    "explanation": "attachedToRef désigne l’activité surveillée ; cancelActivity précise si elle est interrompue.",
+    "ref": "§ 10.5.4",
+    "visual": [
+      "boundary",
+      "timer",
+      "boundary",
+      false
+    ],
+    "xml": null,
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-75",
+    "track": "xml",
+    "level": "expert",
+    "category": "Correspondances",
+    "prompt": "Quel élément graphique correspond à cet extrait XML ?",
+    "answer": "Timer de bordure non interruptif",
+    "wrong": [
+      "Timer de bordure interruptif",
+      "Message de bordure interruptif",
+      "Message de bordure non interruptif"
+    ],
+    "explanation": "attachedToRef désigne l’activité surveillée ; cancelActivity précise si elle est interrompue.",
+    "ref": "§ 10.5.4",
+    "visual": null,
+    "xml": "<bpmn:boundaryEvent id=\"E\" attachedToRef=\"A\" cancelActivity=\"false\"><bpmn:timerEventDefinition /></bpmn:boundaryEvent>",
+    "solutionVisual": [
+      "boundary",
+      "timer",
+      "boundary",
+      true
+    ]
+  },
+  {
+    "id": "xml-76",
+    "track": "xml",
+    "level": "expert",
+    "category": "Correspondances",
+    "prompt": "Quel extrait XML décrit le symbole affiché ?",
+    "answer": "<bpmn:boundaryEvent id=\"E\" attachedToRef=\"A\" cancelActivity=\"false\"><bpmn:timerEventDefinition /></bpmn:boundaryEvent>",
+    "wrong": [
+      "<bpmn:boundaryEvent id=\"E\" attachedToRef=\"A\" cancelActivity=\"true\"><bpmn:timerEventDefinition /></bpmn:boundaryEvent>",
+      "<bpmn:boundaryEvent id=\"E\" attachedToRef=\"A\" cancelActivity=\"true\"><bpmn:messageEventDefinition /></bpmn:boundaryEvent>",
+      "<bpmn:boundaryEvent id=\"E\" attachedToRef=\"A\" cancelActivity=\"false\"><bpmn:messageEventDefinition /></bpmn:boundaryEvent>"
+    ],
+    "explanation": "attachedToRef désigne l’activité surveillée ; cancelActivity précise si elle est interrompue.",
+    "ref": "§ 10.5.4",
+    "visual": [
+      "boundary",
+      "timer",
+      "boundary",
+      true
+    ],
+    "xml": null,
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-77",
+    "track": "xml",
+    "level": "expert",
+    "category": "Correspondances",
+    "prompt": "Quel élément graphique correspond à cet extrait XML ?",
+    "answer": "Message de bordure interruptif",
+    "wrong": [
+      "Timer de bordure interruptif",
+      "Timer de bordure non interruptif",
+      "Message de bordure non interruptif"
+    ],
+    "explanation": "attachedToRef désigne l’activité surveillée ; cancelActivity précise si elle est interrompue.",
+    "ref": "§ 10.5.4",
+    "visual": null,
+    "xml": "<bpmn:boundaryEvent id=\"E\" attachedToRef=\"A\" cancelActivity=\"true\"><bpmn:messageEventDefinition /></bpmn:boundaryEvent>",
+    "solutionVisual": [
+      "boundary",
+      "msg",
+      "boundary",
+      false
+    ]
+  },
+  {
+    "id": "xml-78",
+    "track": "xml",
+    "level": "expert",
+    "category": "Correspondances",
+    "prompt": "Quel extrait XML décrit le symbole affiché ?",
+    "answer": "<bpmn:boundaryEvent id=\"E\" attachedToRef=\"A\" cancelActivity=\"true\"><bpmn:messageEventDefinition /></bpmn:boundaryEvent>",
+    "wrong": [
+      "<bpmn:boundaryEvent id=\"E\" attachedToRef=\"A\" cancelActivity=\"true\"><bpmn:timerEventDefinition /></bpmn:boundaryEvent>",
+      "<bpmn:boundaryEvent id=\"E\" attachedToRef=\"A\" cancelActivity=\"false\"><bpmn:timerEventDefinition /></bpmn:boundaryEvent>",
+      "<bpmn:boundaryEvent id=\"E\" attachedToRef=\"A\" cancelActivity=\"false\"><bpmn:messageEventDefinition /></bpmn:boundaryEvent>"
+    ],
+    "explanation": "attachedToRef désigne l’activité surveillée ; cancelActivity précise si elle est interrompue.",
+    "ref": "§ 10.5.4",
+    "visual": [
+      "boundary",
+      "msg",
+      "boundary",
+      false
+    ],
+    "xml": null,
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-79",
+    "track": "xml",
+    "level": "expert",
+    "category": "Correspondances",
+    "prompt": "Quel élément graphique correspond à cet extrait XML ?",
+    "answer": "Message de bordure non interruptif",
+    "wrong": [
+      "Timer de bordure interruptif",
+      "Timer de bordure non interruptif",
+      "Message de bordure interruptif"
+    ],
+    "explanation": "attachedToRef désigne l’activité surveillée ; cancelActivity précise si elle est interrompue.",
+    "ref": "§ 10.5.4",
+    "visual": null,
+    "xml": "<bpmn:boundaryEvent id=\"E\" attachedToRef=\"A\" cancelActivity=\"false\"><bpmn:messageEventDefinition /></bpmn:boundaryEvent>",
+    "solutionVisual": [
+      "boundary",
+      "msg",
+      "boundary",
+      true
+    ]
+  },
+  {
+    "id": "xml-80",
+    "track": "xml",
+    "level": "expert",
+    "category": "Correspondances",
+    "prompt": "Quel extrait XML décrit le symbole affiché ?",
+    "answer": "<bpmn:boundaryEvent id=\"E\" attachedToRef=\"A\" cancelActivity=\"false\"><bpmn:messageEventDefinition /></bpmn:boundaryEvent>",
+    "wrong": [
+      "<bpmn:boundaryEvent id=\"E\" attachedToRef=\"A\" cancelActivity=\"true\"><bpmn:timerEventDefinition /></bpmn:boundaryEvent>",
+      "<bpmn:boundaryEvent id=\"E\" attachedToRef=\"A\" cancelActivity=\"false\"><bpmn:timerEventDefinition /></bpmn:boundaryEvent>",
+      "<bpmn:boundaryEvent id=\"E\" attachedToRef=\"A\" cancelActivity=\"true\"><bpmn:messageEventDefinition /></bpmn:boundaryEvent>"
+    ],
+    "explanation": "attachedToRef désigne l’activité surveillée ; cancelActivity précise si elle est interrompue.",
+    "ref": "§ 10.5.4",
+    "visual": [
+      "boundary",
+      "msg",
+      "boundary",
+      true
+    ],
+    "xml": null,
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-81",
+    "track": "xml",
+    "level": "expert",
+    "category": "Correspondances",
+    "prompt": "Quel élément graphique correspond à cet extrait XML ?",
+    "answer": "Erreur de bordure interruptive",
+    "wrong": [
+      "Timer de bordure interruptif",
+      "Timer de bordure non interruptif",
+      "Message de bordure interruptif"
+    ],
+    "explanation": "attachedToRef désigne l’activité surveillée ; cancelActivity précise si elle est interrompue.",
+    "ref": "§ 10.5.4",
+    "visual": null,
+    "xml": "<bpmn:boundaryEvent id=\"E\" attachedToRef=\"A\" cancelActivity=\"true\"><bpmn:errorEventDefinition /></bpmn:boundaryEvent>",
+    "solutionVisual": [
+      "boundary",
+      "error",
+      "boundary",
+      false
+    ]
+  },
+  {
+    "id": "xml-82",
+    "track": "xml",
+    "level": "expert",
+    "category": "Correspondances",
+    "prompt": "Quel extrait XML décrit le symbole affiché ?",
+    "answer": "<bpmn:boundaryEvent id=\"E\" attachedToRef=\"A\" cancelActivity=\"true\"><bpmn:errorEventDefinition /></bpmn:boundaryEvent>",
+    "wrong": [
+      "<bpmn:boundaryEvent id=\"E\" attachedToRef=\"A\" cancelActivity=\"true\"><bpmn:timerEventDefinition /></bpmn:boundaryEvent>",
+      "<bpmn:boundaryEvent id=\"E\" attachedToRef=\"A\" cancelActivity=\"false\"><bpmn:timerEventDefinition /></bpmn:boundaryEvent>",
+      "<bpmn:boundaryEvent id=\"E\" attachedToRef=\"A\" cancelActivity=\"true\"><bpmn:messageEventDefinition /></bpmn:boundaryEvent>"
+    ],
+    "explanation": "attachedToRef désigne l’activité surveillée ; cancelActivity précise si elle est interrompue.",
+    "ref": "§ 10.5.4",
+    "visual": [
+      "boundary",
+      "error",
+      "boundary",
+      false
+    ],
+    "xml": null,
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-83",
+    "track": "xml",
+    "level": "expert",
+    "category": "Correspondances",
+    "prompt": "Quel élément graphique correspond à cet extrait XML ?",
+    "answer": "Sous-processus événementiel replié",
+    "wrong": [
+      "Transaction repliée",
+      "Sous-processus ad hoc replié",
+      "Activité de compensation"
+    ],
+    "explanation": "triggeredByEvent distingue un sous-processus événementiel ; son événement de début est à définir dans son contenu.",
+    "ref": "§ 10.3.5",
+    "visual": null,
+    "xml": "<bpmn:subProcess id=\"S\" triggeredByEvent=\"true\" />\n<!-- DI : isExpanded=\"false\" -->",
+    "solutionVisual": [
+      "task",
+      "eventsub"
+    ]
+  },
+  {
+    "id": "xml-84",
+    "track": "xml",
+    "level": "expert",
+    "category": "Correspondances",
+    "prompt": "Quel extrait XML décrit le symbole affiché ?",
+    "answer": "<bpmn:subProcess id=\"S\" triggeredByEvent=\"true\" />\n<!-- DI : isExpanded=\"false\" -->",
+    "wrong": [
+      "<bpmn:transaction id=\"S\" />\n<!-- DI : isExpanded=\"false\" -->",
+      "<bpmn:adHocSubProcess id=\"S\" />\n<!-- DI : isExpanded=\"false\" -->",
+      "<bpmn:task id=\"A\" isForCompensation=\"true\" />"
+    ],
+    "explanation": "triggeredByEvent distingue un sous-processus événementiel ; son événement de début est à définir dans son contenu.",
+    "ref": "§ 10.3.5",
+    "visual": [
+      "task",
+      "eventsub"
+    ],
+    "xml": null,
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-85",
+    "track": "xml",
+    "level": "expert",
+    "category": "Correspondances",
+    "prompt": "Quel élément graphique correspond à cet extrait XML ?",
+    "answer": "Transaction repliée",
+    "wrong": [
+      "Sous-processus événementiel replié",
+      "Sous-processus ad hoc replié",
+      "Activité de compensation"
+    ],
+    "explanation": "transaction est un sous-processus spécialisé. Le double contour lui est associé.",
+    "ref": "§ 10.3 ; 10.7",
+    "visual": null,
+    "xml": "<bpmn:transaction id=\"S\" />\n<!-- DI : isExpanded=\"false\" -->",
+    "solutionVisual": [
+      "task",
+      "transaction"
+    ]
+  },
+  {
+    "id": "xml-86",
+    "track": "xml",
+    "level": "expert",
+    "category": "Correspondances",
+    "prompt": "Quel extrait XML décrit le symbole affiché ?",
+    "answer": "<bpmn:transaction id=\"S\" />\n<!-- DI : isExpanded=\"false\" -->",
+    "wrong": [
+      "<bpmn:subProcess id=\"S\" triggeredByEvent=\"true\" />\n<!-- DI : isExpanded=\"false\" -->",
+      "<bpmn:adHocSubProcess id=\"S\" />\n<!-- DI : isExpanded=\"false\" -->",
+      "<bpmn:task id=\"A\" isForCompensation=\"true\" />"
+    ],
+    "explanation": "transaction est un sous-processus spécialisé. Le double contour lui est associé.",
+    "ref": "§ 10.3 ; 10.7",
+    "visual": [
+      "task",
+      "transaction"
+    ],
+    "xml": null,
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-87",
+    "track": "xml",
+    "level": "expert",
+    "category": "Correspondances",
+    "prompt": "Quel élément graphique correspond à cet extrait XML ?",
+    "answer": "Sous-processus ad hoc replié",
+    "wrong": [
+      "Sous-processus événementiel replié",
+      "Transaction repliée",
+      "Activité de compensation"
+    ],
+    "explanation": "adHocSubProcess indique un ensemble d’activités à ordre flexible.",
+    "ref": "§ 10.3",
+    "visual": null,
+    "xml": "<bpmn:adHocSubProcess id=\"S\" />\n<!-- DI : isExpanded=\"false\" -->",
+    "solutionVisual": [
+      "task",
+      "adhoc"
+    ]
+  },
+  {
+    "id": "xml-88",
+    "track": "xml",
+    "level": "expert",
+    "category": "Correspondances",
+    "prompt": "Quel extrait XML décrit le symbole affiché ?",
+    "answer": "<bpmn:adHocSubProcess id=\"S\" />\n<!-- DI : isExpanded=\"false\" -->",
+    "wrong": [
+      "<bpmn:subProcess id=\"S\" triggeredByEvent=\"true\" />\n<!-- DI : isExpanded=\"false\" -->",
+      "<bpmn:transaction id=\"S\" />\n<!-- DI : isExpanded=\"false\" -->",
+      "<bpmn:task id=\"A\" isForCompensation=\"true\" />"
+    ],
+    "explanation": "adHocSubProcess indique un ensemble d’activités à ordre flexible.",
+    "ref": "§ 10.3",
+    "visual": [
+      "task",
+      "adhoc"
+    ],
+    "xml": null,
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-89",
+    "track": "xml",
+    "level": "expert",
+    "category": "Correspondances",
+    "prompt": "Quel élément graphique correspond à cet extrait XML ?",
+    "answer": "Activité de compensation",
+    "wrong": [
+      "Sous-processus événementiel replié",
+      "Transaction repliée",
+      "Sous-processus ad hoc replié"
+    ],
+    "explanation": "isForCompensation identifie un gestionnaire de compensation plutôt qu’une activité du flux normal.",
+    "ref": "§ 10.3 ; 10.7",
+    "visual": null,
+    "xml": "<bpmn:task id=\"A\" isForCompensation=\"true\" />",
+    "solutionVisual": [
+      "task",
+      "comp"
+    ]
+  },
+  {
+    "id": "xml-90",
+    "track": "xml",
+    "level": "expert",
+    "category": "Correspondances",
+    "prompt": "Quel extrait XML décrit le symbole affiché ?",
+    "answer": "<bpmn:task id=\"A\" isForCompensation=\"true\" />",
+    "wrong": [
+      "<bpmn:subProcess id=\"S\" triggeredByEvent=\"true\" />\n<!-- DI : isExpanded=\"false\" -->",
+      "<bpmn:transaction id=\"S\" />\n<!-- DI : isExpanded=\"false\" -->",
+      "<bpmn:adHocSubProcess id=\"S\" />\n<!-- DI : isExpanded=\"false\" -->"
+    ],
+    "explanation": "isForCompensation identifie un gestionnaire de compensation plutôt qu’une activité du flux normal.",
+    "ref": "§ 10.3 ; 10.7",
+    "visual": [
+      "task",
+      "comp"
+    ],
+    "xml": null,
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-91",
+    "track": "xml",
+    "level": "beginner",
+    "category": "Structure XML",
+    "prompt": "Quel est le rôle de la balise definitions ?",
+    "answer": "Elle contient les définitions BPMN et leurs espaces de noms.",
+    "wrong": [
+      "Elle exécute toutes les tâches.",
+      "Elle représente une piscine.",
+      "Elle définit une passerelle."
+    ],
+    "explanation": "definitions est l’élément racine du document BPMN.",
+    "ref": "§ 8.2",
+    "visual": null,
+    "xml": "<bpmn:definitions\n  xmlns:bpmn=\"http://www.omg.org/spec/BPMN/20100524/MODEL\"\n  targetNamespace=\"urn:exemple\">\n  <bpmn:process id=\"P\" />\n</bpmn:definitions>",
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-92",
+    "track": "xml",
+    "level": "beginner",
+    "category": "Structure XML",
+    "prompt": "Quel attribut est utilisé comme identifiant ?",
+    "answer": "id=\"T1\"",
+    "wrong": [
+      "name=\"Vérifier\"",
+      "userTask",
+      "bpmn"
+    ],
+    "explanation": "id sert aux références ; name est le libellé.",
+    "ref": "§ 8.3",
+    "visual": null,
+    "xml": "<bpmn:userTask id=\"T1\" name=\"Vérifier\" />",
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-93",
+    "track": "xml",
+    "level": "beginner",
+    "category": "Structure XML",
+    "prompt": "Quelle est la valeur du libellé métier ?",
+    "answer": "Traiter le lot",
+    "wrong": [
+      "A1",
+      "task",
+      "bpmn"
+    ],
+    "explanation": "name fournit le libellé, sans déterminer l’identité technique.",
+    "ref": "§ 8.3",
+    "visual": null,
+    "xml": "<bpmn:task id=\"A1\" name=\"Traiter le lot\" />",
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-94",
+    "track": "xml",
+    "level": "beginner",
+    "category": "Lecture XML",
+    "prompt": "Quel est le sens du flux ?",
+    "answer": "De Controle vers Validation.",
+    "wrong": [
+      "De Validation vers Controle.",
+      "Dans les deux sens.",
+      "Du pool vers un message."
+    ],
+    "explanation": "sourceRef est le point de départ ; targetRef est la destination.",
+    "ref": "§ 8.4",
+    "visual": null,
+    "xml": "<bpmn:sequenceFlow id=\"F\" sourceRef=\"Controle\" targetRef=\"Validation\" />",
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-95",
+    "track": "xml",
+    "level": "beginner",
+    "category": "Lecture XML",
+    "prompt": "Quel ordre décrit ces flux ?",
+    "answer": "Début → A → B → fin.",
+    "wrong": [
+      "Début → B → A → fin.",
+      "A et B en parallèle.",
+      "Début → fin sans activité."
+    ],
+    "explanation": "Les références des trois flux permettent de reconstruire l’ordre.",
+    "ref": "§ 8.4",
+    "visual": null,
+    "xml": "<bpmn:startEvent id=\"S\" />\n<bpmn:task id=\"A\" />\n<bpmn:task id=\"B\" />\n<bpmn:endEvent id=\"E\" />\n<bpmn:sequenceFlow id=\"F1\" sourceRef=\"S\" targetRef=\"A\" />\n<bpmn:sequenceFlow id=\"F2\" sourceRef=\"A\" targetRef=\"B\" />\n<bpmn:sequenceFlow id=\"F3\" sourceRef=\"B\" targetRef=\"E\" />",
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-96",
+    "track": "xml",
+    "level": "beginner",
+    "category": "Structure XML",
+    "prompt": "Le préfixe bpmn est-il imposé ?",
+    "answer": "Non, c’est l’espace de noms associé qui compte.",
+    "wrong": [
+      "Oui, toujours.",
+      "Oui, sauf pour les événements.",
+      "Non, car XML ignore les espaces de noms."
+    ],
+    "explanation": "Un autre préfixe lié à la même URI peut désigner le même élément.",
+    "ref": "§ 8.2",
+    "visual": null,
+    "xml": "<bpmn:task xmlns:bpmn=\"http://www.omg.org/spec/BPMN/20100524/MODEL\" id=\"A\" />",
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-97",
+    "track": "xml",
+    "level": "beginner",
+    "category": "BPMN DI",
+    "prompt": "Quel élément contient les coordonnées et dimensions d’une forme ?",
+    "answer": "dc:Bounds",
+    "wrong": [
+      "bpmnElement",
+      "id",
+      "BPMNShape uniquement"
+    ],
+    "explanation": "Bounds décrit le rectangle englobant de la forme.",
+    "ref": "§ 12",
+    "visual": null,
+    "xml": "<bpmndi:BPMNShape id=\"Shape_A\" bpmnElement=\"A\">\n  <dc:Bounds x=\"100\" y=\"50\" width=\"120\" height=\"70\" />\n</bpmndi:BPMNShape>",
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-98",
+    "track": "xml",
+    "level": "beginner",
+    "category": "BPMN DI",
+    "prompt": "Quelle propriété relie la forme à l’activité logique ?",
+    "answer": "bpmnElement=\"A\"",
+    "wrong": [
+      "id=\"Shape_A\"",
+      "x=\"100\"",
+      "width=\"120\""
+    ],
+    "explanation": "bpmnElement référence l’élément métier ; le Shape a son propre ID.",
+    "ref": "§ 12",
+    "visual": null,
+    "xml": "<bpmndi:BPMNShape id=\"Shape_A\" bpmnElement=\"A\">\n  <dc:Bounds x=\"100\" y=\"50\" width=\"120\" height=\"70\" />\n</bpmndi:BPMNShape>",
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-99",
+    "track": "xml",
+    "level": "beginner",
+    "category": "Diagnostic",
+    "prompt": "Quel problème XML repérez-vous ?",
+    "answer": "Les balises ouvrante et fermante ne correspondent pas.",
+    "wrong": [
+      "Le nom ne peut pas être français.",
+      "Un id est interdit.",
+      "Le préfixe bpmn est interdit."
+    ],
+    "explanation": "Un XML bien formé exige des balises de fermeture correspondantes.",
+    "ref": "Syntaxe XML",
+    "visual": null,
+    "xml": "<bpmn:task id=\"A\" name=\"Contrôler\">\n</bpmn:userTask>",
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-100",
+    "track": "xml",
+    "level": "beginner",
+    "category": "Diagnostic",
+    "prompt": "Quelle correction faut-il apporter ?",
+    "answer": "Attribuer des identifiants distincts aux deux tâches.",
+    "wrong": [
+      "Remplacer task par process.",
+      "Supprimer tous les espaces.",
+      "Utiliser deux fois le même nom."
+    ],
+    "explanation": "Les identifiants XML de type ID doivent être uniques dans le document.",
+    "ref": "§ 8.3",
+    "visual": null,
+    "xml": "<bpmn:task id=\"A\" />\n<bpmn:task id=\"A\" />",
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-101",
+    "track": "xml",
+    "level": "intermediate",
+    "category": "Appels et sous-processus",
+    "prompt": "Que désigne calledElement ?",
+    "answer": "La définition de la tâche globale ou du processus appelé.",
+    "wrong": [
+      "Le nom du pool appelant.",
+      "La prochaine activité du flux.",
+      "Le type de passerelle."
+    ],
+    "explanation": "calledElement référence un CallableElement.",
+    "ref": "§ 10.3.6",
+    "visual": null,
+    "xml": "<bpmn:callActivity id=\"C\" calledElement=\"Controle\" />",
+    "solutionVisual": [
+      "task",
+      "call"
+    ]
+  },
+  {
+    "id": "xml-102",
+    "track": "xml",
+    "level": "intermediate",
+    "category": "Appels et sous-processus",
+    "prompt": "Quel élément est intégré au processus parent ?",
+    "answer": "S, défini à l’intérieur de P.",
+    "wrong": [
+      "P est une tâche globale.",
+      "A est un processus indépendant.",
+      "S est un appel externe."
+    ],
+    "explanation": "subProcess contient des flowElements locaux.",
+    "ref": "§ 10.3.5",
+    "visual": null,
+    "xml": "<bpmn:process id=\"P\"><bpmn:subProcess id=\"S\"><bpmn:task id=\"A\" /></bpmn:subProcess></bpmn:process>",
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-103",
+    "track": "xml",
+    "level": "intermediate",
+    "category": "Appels et sous-processus",
+    "prompt": "Quelle cible est appelée ?",
+    "answer": "La tâche globale Verifier.",
+    "wrong": [
+      "Un sous-processus intégré.",
+      "Le processus P lui-même.",
+      "Un événement de message."
+    ],
+    "explanation": "Verifier est une globalUserTask et non un process.",
+    "ref": "§ 10.3.6",
+    "visual": null,
+    "xml": "<bpmn:globalUserTask id=\"Verifier\" />\n<bpmn:process id=\"P\"><bpmn:callActivity id=\"C\" calledElement=\"Verifier\" /></bpmn:process>",
+    "solutionVisual": [
+      "task",
+      "calltask"
+    ]
+  },
+  {
+    "id": "xml-104",
+    "track": "xml",
+    "level": "intermediate",
+    "category": "BPMN DI",
+    "prompt": "Que change isExpanded=\"false\" ?",
+    "answer": "Le contenu est graphiquement replié.",
+    "wrong": [
+      "Le sous-processus est supprimé.",
+      "Le sous-processus devient une activité d’appel.",
+      "L’exécution est désactivée."
+    ],
+    "explanation": "isExpanded est une propriété du dessin, pas de la logique.",
+    "ref": "§ 12",
+    "visual": null,
+    "xml": "<bpmndi:BPMNShape id=\"Shape_S\" bpmnElement=\"S\" isExpanded=\"false\">\n  <dc:Bounds x=\"20\" y=\"30\" width=\"120\" height=\"70\"/>\n</bpmndi:BPMNShape>",
+    "solutionVisual": [
+      "task",
+      "collapsed"
+    ]
+  },
+  {
+    "id": "xml-105",
+    "track": "xml",
+    "level": "intermediate",
+    "category": "Lecture XML",
+    "prompt": "Quel est le flux par défaut ?",
+    "answer": "F2 vers B.",
+    "wrong": [
+      "Tous les flux de G.",
+      "Le flux entrant dans G.",
+      "Aucun car F2 ne porte pas default."
+    ],
+    "explanation": "Le défaut est déclaré sur l’élément source, en référençant le flux.",
+    "ref": "§ 10.6",
+    "visual": null,
+    "xml": "<bpmn:exclusiveGateway id=\"G\" default=\"F2\" />\n<bpmn:sequenceFlow id=\"F2\" sourceRef=\"G\" targetRef=\"B\" />",
+    "solutionVisual": [
+      "line",
+      "default"
+    ]
+  },
+  {
+    "id": "xml-106",
+    "track": "xml",
+    "level": "intermediate",
+    "category": "Lecture XML",
+    "prompt": "Que représente ce contenu du flux ?",
+    "answer": "Une condition de passage.",
+    "wrong": [
+      "Une règle de dessin.",
+      "Une attente de 1000 secondes.",
+      "Une association de données."
+    ],
+    "explanation": "conditionExpression contient l’expression ; &gt; est l’échappement XML de >. Le langage d’expression dépend du modèle ou moteur.",
+    "ref": "§ 8.4",
+    "visual": null,
+    "xml": "<bpmn:sequenceFlow id=\"F\" sourceRef=\"A\" targetRef=\"B\"><bpmn:conditionExpression xsi:type=\"bpmn:tFormalExpression\">montant &gt; 1000</bpmn:conditionExpression></bpmn:sequenceFlow>",
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-107",
+    "track": "xml",
+    "level": "intermediate",
+    "category": "Données",
+    "prompt": "Quelle définition désigne l’objet persistant ?",
+    "answer": "DB, référencé par DB_ref.",
+    "wrong": [
+      "DB_ref est une nouvelle base indépendante.",
+      "DB est une tâche.",
+      "Référentiel est un flux de message."
+    ],
+    "explanation": "Le magasin global et sa référence graphique dans le processus sont distincts.",
+    "ref": "§ 10.4",
+    "visual": null,
+    "xml": "<bpmn:dataStore id=\"DB\" name=\"Référentiel\" />\n<bpmn:dataStoreReference id=\"DB_ref\" dataStoreRef=\"DB\" />",
+    "solutionVisual": [
+      "store"
+    ]
+  },
+  {
+    "id": "xml-108",
+    "track": "xml",
+    "level": "intermediate",
+    "category": "Données",
+    "prompt": "Que relie dataObjectRef ?",
+    "answer": "La référence D_ref à l’objet D.",
+    "wrong": [
+      "Un flux au prochain événement.",
+      "Deux participants.",
+      "Une tâche à sa définition globale."
+    ],
+    "explanation": "Plusieurs références peuvent désigner le même objet au sein du périmètre.",
+    "ref": "§ 10.4",
+    "visual": null,
+    "xml": "<bpmn:dataObject id=\"D\" />\n<bpmn:dataObjectReference id=\"D_ref\" dataObjectRef=\"D\" />",
+    "solutionVisual": [
+      "doc",
+      "data"
+    ]
+  },
+  {
+    "id": "xml-109",
+    "track": "xml",
+    "level": "intermediate",
+    "category": "Participants",
+    "prompt": "Quel rôle joue processRef ?",
+    "answer": "Le participant expose le processus P.",
+    "wrong": [
+      "Le participant lance nécessairement P par timer.",
+      "P est un couloir.",
+      "P est un message."
+    ],
+    "explanation": "participant appartient à une collaboration ; processRef lie son processus.",
+    "ref": "§ 9.3",
+    "visual": null,
+    "xml": "<bpmn:participant id=\"Pool\" name=\"Canton\" processRef=\"P\" />",
+    "solutionVisual": [
+      "pool",
+      "pool"
+    ]
+  },
+  {
+    "id": "xml-110",
+    "track": "xml",
+    "level": "intermediate",
+    "category": "Participants",
+    "prompt": "Comment affecter une activité au couloir ?",
+    "answer": "Le couloir L référence le nœud T1.",
+    "wrong": [
+      "Le couloir appelle T1 comme une tâche globale.",
+      "T1 devient un participant.",
+      "Un flux de message relie L et T1."
+    ],
+    "explanation": "flowNodeRef référence les nœuds classés dans le couloir.",
+    "ref": "§ 10.8",
+    "visual": null,
+    "xml": "<bpmn:lane id=\"L\" name=\"Agent\"><bpmn:flowNodeRef>T1</bpmn:flowNodeRef></bpmn:lane>",
+    "solutionVisual": [
+      "pool",
+      "lane"
+    ]
+  },
+  {
+    "id": "xml-111",
+    "track": "xml",
+    "level": "expert",
+    "category": "Appels et sous-processus",
+    "prompt": "Que peut-on conclure de cet appel sans calledElement ?",
+    "answer": "Le schéma autorise l’omission, mais l’appel n’a pas de cible identifiée.",
+    "wrong": [
+      "Le XML est forcément mal formé.",
+      "Une tâche globale Contrôler est créée automatiquement.",
+      "Le contour devient obligatoirement fin."
+    ],
+    "explanation": "calledElement est optionnel dans le XSD ; un appel exécutable exige une cible résolue.",
+    "ref": "§ 10.3.6",
+    "visual": null,
+    "xml": "<bpmn:callActivity id=\"C\" name=\"Contrôler\" />",
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-112",
+    "track": "xml",
+    "level": "expert",
+    "category": "Appels et sous-processus",
+    "prompt": "À quoi sert le préfixe commun dans cette référence ?",
+    "answer": "Il rattache Controle à l’espace de noms importé urn:commun.",
+    "wrong": [
+      "Il désigne un couloir.",
+      "Il définit le contour de l’activité.",
+      "Il remplace le fichier importé."
+    ],
+    "explanation": "calledElement est un QName ; son préfixe identifie un espace de noms. L’outil doit pouvoir résoudre la définition.",
+    "ref": "§ 8.2 ; 10.3.6",
+    "visual": null,
+    "xml": "<bpmn:definitions xmlns:bpmn=\"http://www.omg.org/spec/BPMN/20100524/MODEL\"\n  xmlns:commun=\"urn:commun\" targetNamespace=\"urn:local\">\n  <bpmn:import namespace=\"urn:commun\" location=\"commun.bpmn\"\n    importType=\"http://www.omg.org/spec/BPMN/20100524/MODEL\"/>\n  <bpmn:process id=\"P\">\n    <bpmn:callActivity id=\"C\" calledElement=\"commun:Controle\" />\n  </bpmn:process>\n</bpmn:definitions>",
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-113",
+    "track": "xml",
+    "level": "expert",
+    "category": "Diagnostic",
+    "prompt": "Pourquoi cette référence est-elle incomplète ?",
+    "answer": "La cible Verification ne correspond pas à Verifier, si aucune autre définition ne la fournit.",
+    "wrong": [
+      "Verifier ne peut jamais être global.",
+      "callActivity ne peut avoir un id.",
+      "Les deux noms doivent être traduits en français."
+    ],
+    "explanation": "Un appel doit désigner une définition résoluble, pas seulement une chaîne ressemblante.",
+    "ref": "§ 10.3.6",
+    "visual": null,
+    "xml": "<bpmn:globalUserTask id=\"Verifier\" />\n<bpmn:callActivity id=\"C\" calledElement=\"Verification\" />",
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-114",
+    "track": "xml",
+    "level": "expert",
+    "category": "Événements",
+    "prompt": "Comment interpréter les deux définitions ?",
+    "answer": "Les deux déclencheurs doivent être satisfaits.",
+    "wrong": [
+      "Le premier déclencheur suffit.",
+      "Les deux événements sont émis.",
+      "Deux tâches sont automatiquement instanciées."
+    ],
+    "explanation": "parallelMultiple=true exige toutes les définitions ; false correspond au multiple ordinaire.",
+    "ref": "§ 10.5",
+    "visual": null,
+    "xml": "<bpmn:intermediateCatchEvent id=\"E\" parallelMultiple=\"true\"><bpmn:messageEventDefinition messageRef=\"M\" />\n  <bpmn:signalEventDefinition signalRef=\"S\" /></bpmn:intermediateCatchEvent>",
+    "solutionVisual": [
+      "event",
+      "parallel",
+      "catch"
+    ]
+  },
+  {
+    "id": "xml-115",
+    "track": "xml",
+    "level": "expert",
+    "category": "Événements",
+    "prompt": "Dans quel cas le sous-processus événementiel interrompt-il son périmètre ?",
+    "answer": "Il ne l’interrompt pas sur ce déclencheur.",
+    "wrong": [
+      "Il l’interrompt systématiquement.",
+      "Il ne peut jamais démarrer.",
+      "Il termine le processus parent."
+    ],
+    "explanation": "isInterrupting=false sur le début du sous-processus événementiel permet une branche supplémentaire.",
+    "ref": "§ 10.5.2",
+    "visual": null,
+    "xml": "<bpmn:subProcess id=\"S\" triggeredByEvent=\"true\"><bpmn:startEvent id=\"E\" isInterrupting=\"false\"><bpmn:messageEventDefinition /></bpmn:startEvent></bpmn:subProcess>",
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-116",
+    "track": "xml",
+    "level": "expert",
+    "category": "Passerelles",
+    "prompt": "Que signifie cette combinaison ?",
+    "answer": "Passerelle événementielle parallèle instanciante.",
+    "wrong": [
+      "Passerelle AND de jonction.",
+      "Passerelle événementielle exclusive classique.",
+      "Passerelle inclusive instanciante."
+    ],
+    "explanation": "instantiate=true et eventGatewayType=Parallel définissent cette variante.",
+    "ref": "§ 10.6.6",
+    "visual": null,
+    "xml": "<bpmn:eventBasedGateway id=\"G\" instantiate=\"true\" eventGatewayType=\"Parallel\" />",
+    "solutionVisual": [
+      "gateway",
+      "eventpar"
+    ]
+  },
+  {
+    "id": "xml-117",
+    "track": "xml",
+    "level": "expert",
+    "category": "Répétition",
+    "prompt": "Que signifie completionCondition ?",
+    "answer": "Une condition peut achever la multi-instance avant toutes les instances.",
+    "wrong": [
+      "Elle garantit que cinq instances se terminent toujours normalement.",
+      "Elle fixe les coordonnées du marqueur.",
+      "Elle déclenche une transaction."
+    ],
+    "explanation": "La condition d’achèvement peut interrompre les instances restantes ; la syntaxe concrète de l’expression dépend du moteur.",
+    "ref": "§ 10.3.8",
+    "visual": null,
+    "xml": "<bpmn:multiInstanceLoopCharacteristics isSequential=\"false\"><bpmn:loopCardinality>5</bpmn:loopCardinality>\n  <bpmn:completionCondition>conditionAtteinte</bpmn:completionCondition></bpmn:multiInstanceLoopCharacteristics>",
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-118",
+    "track": "xml",
+    "level": "expert",
+    "category": "BPMN DI",
+    "prompt": "Quel élément décrit la géométrie d’un connecteur ?",
+    "answer": "Les di:waypoint successifs.",
+    "wrong": [
+      "Les sourceRef et targetRef uniquement.",
+      "La conditionExpression.",
+      "Le name de la passerelle."
+    ],
+    "explanation": "Les waypoints dessinent la polyline ; le flux logique est référencé via bpmnElement.",
+    "ref": "§ 12",
+    "visual": null,
+    "xml": "<bpmndi:BPMNEdge id=\"Edge_F\" bpmnElement=\"F\">\n  <di:waypoint x=\"120\" y=\"90\" />\n  <di:waypoint x=\"240\" y=\"90\" />\n</bpmndi:BPMNEdge>",
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-119",
+    "track": "xml",
+    "level": "expert",
+    "category": "Données",
+    "prompt": "Quelle activité est visée par la compensation ?",
+    "answer": "L’activité Reservation, si elle est éligible à la compensation.",
+    "wrong": [
+      "Toutes les tâches de la collaboration sans exception.",
+      "L’activité immédiatement suivante.",
+      "Un magasin de données."
+    ],
+    "explanation": "activityRef permet de cibler l’activité dont le gestionnaire compensatoire doit s’exécuter.",
+    "ref": "§ 10.5 ; 10.7",
+    "visual": null,
+    "xml": "<bpmn:intermediateThrowEvent id=\"E\"><bpmn:compensateEventDefinition activityRef=\"Reservation\" /></bpmn:intermediateThrowEvent>",
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-120",
+    "track": "xml",
+    "level": "expert",
+    "category": "Diagnostic",
+    "prompt": "Quelle anomalie sémantique est présente ?",
+    "answer": "Un flux de séquence traverse deux processus.",
+    "wrong": [
+      "Le fichier ne peut contenir deux process.",
+      "Les tâches doivent avoir le même id.",
+      "Le XML ne peut contenir sequenceFlow."
+    ],
+    "explanation": "Une séquence reste dans son périmètre de processus ; entre participants on modélise les échanges par messageFlow.",
+    "ref": "§ 9.4 ; 10.6",
+    "visual": null,
+    "xml": "<bpmn:process id=\"P1\"><bpmn:task id=\"A\" /><bpmn:sequenceFlow id=\"F\" sourceRef=\"A\" targetRef=\"B\" /></bpmn:process>\n<bpmn:process id=\"P2\"><bpmn:task id=\"B\" /></bpmn:process>",
+    "solutionVisual": null
+  },
+  {
+    "id": "xml-121",
+    "track": "xml",
+    "level": "beginner",
+    "category": "Analyse de code",
+    "prompt": "Quelles affirmations sont vraies concernant cet extrait XML ?",
+    "answer": "A est une tâche utilisateur. • F3 relie B à E.",
+    "wrong": [],
+    "explanation": "",
+    "ref": "§ 10.3 ; 10.5 ; 10.6",
+    "visual": null,
+    "xml": "<bpmn:process id=\"P\">\n  <bpmn:startEvent id=\"S\"/>\n  <bpmn:userTask id=\"A\" name=\"Contrôler\"/>\n  <bpmn:serviceTask id=\"B\" name=\"Valider\"/>\n  <bpmn:endEvent id=\"E\"/>\n  <bpmn:sequenceFlow id=\"F1\" sourceRef=\"S\" targetRef=\"A\"/>\n  <bpmn:sequenceFlow id=\"F2\" sourceRef=\"A\" targetRef=\"B\"/>\n  <bpmn:sequenceFlow id=\"F3\" sourceRef=\"B\" targetRef=\"E\"/>\n</bpmn:process>",
+    "solutionVisual": null,
+    "kind": "statements",
+    "choices": [
+      {
+        "text": "A est une tâche utilisateur.",
+        "correct": true,
+        "why": "userTask définit A."
+      },
+      {
+        "text": "B précède A.",
+        "correct": false,
+        "why": "F2 va de A vers B."
+      },
+      {
+        "text": "F3 relie B à E.",
+        "correct": true,
+        "why": "sourceRef=B et targetRef=E."
+      },
+      {
+        "text": "Le processus se divise en deux branches.",
+        "correct": false,
+        "why": "Les flux sont linéaires."
+      }
+    ],
+    "title": "Enchaînement de tâches"
+  },
+  {
+    "id": "xml-122",
+    "track": "xml",
+    "level": "beginner",
+    "category": "Analyse de code",
+    "prompt": "Quelle description correspond à la logique décrite par cet extrait XML ?",
+    "answer": "Un début simple lance Contrôler, puis Valider, puis une fin simple.",
+    "wrong": [],
+    "explanation": "",
+    "ref": "§ 10.3 ; 10.5 ; 10.6",
+    "visual": null,
+    "xml": "<bpmn:process id=\"P\">\n  <bpmn:startEvent id=\"S\"/>\n  <bpmn:userTask id=\"A\" name=\"Contrôler\"/>\n  <bpmn:serviceTask id=\"B\" name=\"Valider\"/>\n  <bpmn:endEvent id=\"E\"/>\n  <bpmn:sequenceFlow id=\"F1\" sourceRef=\"S\" targetRef=\"A\"/>\n  <bpmn:sequenceFlow id=\"F2\" sourceRef=\"A\" targetRef=\"B\"/>\n  <bpmn:sequenceFlow id=\"F3\" sourceRef=\"B\" targetRef=\"E\"/>\n</bpmn:process>",
+    "solutionVisual": null,
+    "kind": "story",
+    "choices": [
+      {
+        "text": "Un début simple lance Contrôler, puis Valider, puis une fin simple.",
+        "correct": true,
+        "why": "Les trois flux imposent cet ordre."
+      },
+      {
+        "text": "Valider puis Contrôler, avant la fin.",
+        "correct": false,
+        "why": "F2 impose l’ordre inverse."
+      },
+      {
+        "text": "Les deux tâches sont parallèles.",
+        "correct": false,
+        "why": "Aucune divergence."
+      },
+      {
+        "text": "Un message démarre P et lance deux tâches.",
+        "correct": false,
+        "why": "Le début est simple."
+      }
+    ],
+    "title": "Enchaînement de tâches"
+  },
+  {
+    "id": "xml-123",
+    "track": "xml",
+    "level": "intermediate",
+    "category": "Analyse de code",
+    "prompt": "Quelles affirmations sont vraies concernant cet extrait XML ?",
+    "answer": "Le timer est attaché à A. • Le délai est de dix jours. • F relie le timer au rappel.",
+    "wrong": [],
+    "explanation": "",
+    "ref": "§ 10.5.4",
+    "visual": null,
+    "xml": "<bpmn:userTask id=\"A\" name=\"Instruire\"/>\n<bpmn:boundaryEvent id=\"Timer\" attachedToRef=\"A\"\n                    cancelActivity=\"false\">\n  <bpmn:timerEventDefinition>\n    <bpmn:timeDuration>P10D</bpmn:timeDuration>\n  </bpmn:timerEventDefinition>\n</bpmn:boundaryEvent>\n<bpmn:task id=\"R\" name=\"Envoyer un rappel\"/>\n<bpmn:sequenceFlow id=\"F\" sourceRef=\"Timer\" targetRef=\"R\"/>",
+    "solutionVisual": null,
+    "kind": "statements",
+    "choices": [
+      {
+        "text": "Le timer est attaché à A.",
+        "correct": true,
+        "why": "attachedToRef=A."
+      },
+      {
+        "text": "Le délai est de dix jours.",
+        "correct": true,
+        "why": "P10D représente dix jours."
+      },
+      {
+        "text": "Le timer annule A.",
+        "correct": false,
+        "why": "cancelActivity=false."
+      },
+      {
+        "text": "F relie le timer au rappel.",
+        "correct": true,
+        "why": "sourceRef=Timer et targetRef=R."
+      }
+    ],
+    "title": "Rappel pendant l’instruction"
+  },
+  {
+    "id": "xml-124",
+    "track": "xml",
+    "level": "intermediate",
+    "category": "Analyse de code",
+    "prompt": "Quelle description correspond à la logique décrite par cet extrait XML ?",
+    "answer": "Si dix jours expirent pendant A, le rappel démarre sans annuler A.",
+    "wrong": [],
+    "explanation": "",
+    "ref": "§ 10.5.4",
+    "visual": null,
+    "xml": "<bpmn:userTask id=\"A\" name=\"Instruire\"/>\n<bpmn:boundaryEvent id=\"Timer\" attachedToRef=\"A\"\n                    cancelActivity=\"false\">\n  <bpmn:timerEventDefinition>\n    <bpmn:timeDuration>P10D</bpmn:timeDuration>\n  </bpmn:timerEventDefinition>\n</bpmn:boundaryEvent>\n<bpmn:task id=\"R\" name=\"Envoyer un rappel\"/>\n<bpmn:sequenceFlow id=\"F\" sourceRef=\"Timer\" targetRef=\"R\"/>",
+    "solutionVisual": null,
+    "kind": "story",
+    "choices": [
+      {
+        "text": "Si dix jours expirent pendant A, le rappel démarre sans annuler A.",
+        "correct": true,
+        "why": "Bordure non interruptive."
+      },
+      {
+        "text": "A est annulée après dix jours.",
+        "correct": false,
+        "why": "cancelActivity=false."
+      },
+      {
+        "text": "Le rappel débute obligatoirement avant A.",
+        "correct": false,
+        "why": "Il dépend du timer de bordure."
+      },
+      {
+        "text": "Le timer démarre un processus indépendant.",
+        "correct": false,
+        "why": "C’est un événement attaché à A."
+      }
+    ],
+    "title": "Rappel pendant l’instruction"
+  },
+  {
+    "id": "xml-125",
+    "track": "xml",
+    "level": "expert",
+    "category": "Analyse de code",
+    "prompt": "Quelles affirmations sont vraies concernant cet extrait XML ?",
+    "answer": "C1 cible une tâche globale. • C2 cible un processus indépendant.",
+    "wrong": [],
+    "explanation": "",
+    "ref": "§ 10.3.6",
+    "visual": null,
+    "xml": "<bpmn:globalUserTask id=\"VerifierNumero\" name=\"Vérifier le numéro\"/>\n<bpmn:process id=\"Controle\">\n  <bpmn:callActivity id=\"C1\" calledElement=\"VerifierNumero\"/>\n</bpmn:process>\n<bpmn:process id=\"Reception\">\n  <bpmn:callActivity id=\"C2\" calledElement=\"Controle\"/>\n</bpmn:process>",
+    "solutionVisual": [
+      "task",
+      "call"
+    ],
+    "kind": "statements",
+    "choices": [
+      {
+        "text": "C1 cible une tâche globale.",
+        "correct": true,
+        "why": "VerifierNumero est une globalUserTask."
+      },
+      {
+        "text": "C2 cible un processus indépendant.",
+        "correct": true,
+        "why": "Controle est un process."
+      },
+      {
+        "text": "VerifierNumero appartient exclusivement à Controle.",
+        "correct": false,
+        "why": "La définition est globale."
+      },
+      {
+        "text": "Les appels doivent être dans trois fichiers différents.",
+        "correct": false,
+        "why": "Les définitions peuvent coexister dans un même document."
+      }
+    ],
+    "title": "Définition indépendante et appel"
+  },
+  {
+    "id": "xml-126",
+    "track": "xml",
+    "level": "expert",
+    "category": "Analyse de code",
+    "prompt": "Quelle description correspond à la logique décrite par cet extrait XML ?",
+    "answer": "Reception appelle Controle, qui appelle la tâche globale VerifierNumero.",
+    "wrong": [],
+    "explanation": "",
+    "ref": "§ 10.3.6",
+    "visual": null,
+    "xml": "<bpmn:globalUserTask id=\"VerifierNumero\" name=\"Vérifier le numéro\"/>\n<bpmn:process id=\"Controle\">\n  <bpmn:callActivity id=\"C1\" calledElement=\"VerifierNumero\"/>\n</bpmn:process>\n<bpmn:process id=\"Reception\">\n  <bpmn:callActivity id=\"C2\" calledElement=\"Controle\"/>\n</bpmn:process>",
+    "solutionVisual": [
+      "task",
+      "call"
+    ],
+    "kind": "story",
+    "choices": [
+      {
+        "text": "Reception appelle Controle, qui appelle la tâche globale VerifierNumero.",
+        "correct": true,
+        "why": "Les valeurs de calledElement établissent ces deux références."
+      },
+      {
+        "text": "VerifierNumero appelle Reception.",
+        "correct": false,
+        "why": "VerifierNumero est la cible, pas l’appelant."
+      },
+      {
+        "text": "Controle est un sous-processus intégré de Reception.",
+        "correct": false,
+        "why": "Les deux process sont indépendants."
+      },
+      {
+        "text": "C1 et C2 sont deux noms pour la même activité d’appel.",
+        "correct": false,
+        "why": "Ils sont deux éléments logiques distincts."
+      }
+    ],
+    "title": "Définition indépendante et appel"
+  },
+  {
+    "id": "xml-127",
+    "track": "xml",
+    "level": "beginner",
+    "category": "Analyse de code",
+    "prompt": "Quelles affirmations sont vraies concernant cet extrait XML ?",
+    "answer": "A est l’identifiant du travail métier. • La largeur est 120 unités.",
+    "wrong": [],
+    "explanation": "",
+    "ref": "§ 8.3 ; 12",
+    "visual": null,
+    "xml": "<bpmn:task id=\"A\" name=\"Contrôler\"/>\n<bpmndi:BPMNShape id=\"Shape_A\" bpmnElement=\"A\">\n  <dc:Bounds x=\"50\" y=\"80\" width=\"120\" height=\"70\"/>\n</bpmndi:BPMNShape>",
+    "solutionVisual": [
+      "task",
+      "task"
+    ],
+    "kind": "statements",
+    "choices": [
+      {
+        "text": "A est l’identifiant du travail métier.",
+        "correct": true,
+        "why": "La tâche porte id=A."
+      },
+      {
+        "text": "Shape_A est une deuxième tâche.",
+        "correct": false,
+        "why": "Il s’agit de la forme graphique."
+      },
+      {
+        "text": "La largeur est 120 unités.",
+        "correct": true,
+        "why": "width=120."
+      },
+      {
+        "text": "Modifier x modifie l’ordre du processus.",
+        "correct": false,
+        "why": "Les coordonnées ne modifient pas les flux."
+      }
+    ],
+    "title": "Identification et dessin"
+  },
+  {
+    "id": "xml-128",
+    "track": "xml",
+    "level": "beginner",
+    "category": "Analyse de code",
+    "prompt": "Quelle description correspond à la logique décrite par cet extrait XML ?",
+    "answer": "Une tâche Contrôler est définie et son rectangle est positionné aux coordonnées 50,80.",
+    "wrong": [],
+    "explanation": "",
+    "ref": "§ 8.3 ; 12",
+    "visual": null,
+    "xml": "<bpmn:task id=\"A\" name=\"Contrôler\"/>\n<bpmndi:BPMNShape id=\"Shape_A\" bpmnElement=\"A\">\n  <dc:Bounds x=\"50\" y=\"80\" width=\"120\" height=\"70\"/>\n</bpmndi:BPMNShape>",
+    "solutionVisual": [
+      "task",
+      "task"
+    ],
+    "kind": "story",
+    "choices": [
+      {
+        "text": "Une tâche Contrôler est définie et son rectangle est positionné aux coordonnées 50,80.",
+        "correct": true,
+        "why": "Le modèle logique et le dessin sont liés par bpmnElement."
+      },
+      {
+        "text": "Deux tâches sont exécutées en parallèle.",
+        "correct": false,
+        "why": "BPMNShape n’est pas une activité."
+      },
+      {
+        "text": "Une tâche est exécutée pendant 120 secondes.",
+        "correct": false,
+        "why": "width est une dimension graphique."
+      },
+      {
+        "text": "Une tâche utilisateur est définie.",
+        "correct": false,
+        "why": "task est générique."
+      }
+    ],
+    "title": "Identification et dessin"
+  },
+  {
+    "id": "xml-129",
+    "track": "xml",
+    "level": "beginner",
+    "category": "Analyse de code",
+    "prompt": "Quelles affirmations sont vraies concernant cet extrait XML ?",
+    "answer": "P1 est lié au processus P. • P2 est représentable comme piscine fermée.",
+    "wrong": [],
+    "explanation": "",
+    "ref": "§ 9.3–9.4",
+    "visual": null,
+    "xml": "<bpmn:collaboration id=\"C\">\n  <bpmn:participant id=\"P1\" name=\"Canton\" processRef=\"P\"/>\n  <bpmn:participant id=\"P2\" name=\"Partenaire\"/>\n  <bpmn:messageFlow id=\"M\" sourceRef=\"P1\" targetRef=\"P2\"/>\n</bpmn:collaboration>",
+    "solutionVisual": null,
+    "kind": "statements",
+    "choices": [
+      {
+        "text": "P1 est lié au processus P.",
+        "correct": true,
+        "why": "processRef=P."
+      },
+      {
+        "text": "P2 est représentable comme piscine fermée.",
+        "correct": true,
+        "why": "Aucun processRef n’est renseigné."
+      },
+      {
+        "text": "M transporte un jeton de séquence.",
+        "correct": false,
+        "why": "messageFlow représente un échange."
+      },
+      {
+        "text": "Le message est dirigé vers P1.",
+        "correct": false,
+        "why": "targetRef=P2."
+      }
+    ],
+    "title": "Deux participants"
+  },
+  {
+    "id": "xml-130",
+    "track": "xml",
+    "level": "beginner",
+    "category": "Analyse de code",
+    "prompt": "Quelle description correspond à la logique décrite par cet extrait XML ?",
+    "answer": "Le Canton expose le processus P et envoie un message au partenaire, dont le processus n’est pas détaillé.",
+    "wrong": [],
+    "explanation": "",
+    "ref": "§ 9.3–9.4",
+    "visual": null,
+    "xml": "<bpmn:collaboration id=\"C\">\n  <bpmn:participant id=\"P1\" name=\"Canton\" processRef=\"P\"/>\n  <bpmn:participant id=\"P2\" name=\"Partenaire\"/>\n  <bpmn:messageFlow id=\"M\" sourceRef=\"P1\" targetRef=\"P2\"/>\n</bpmn:collaboration>",
+    "solutionVisual": null,
+    "kind": "story",
+    "choices": [
+      {
+        "text": "Le Canton expose le processus P et envoie un message au partenaire, dont le processus n’est pas détaillé.",
+        "correct": true,
+        "why": "Les deux participants et M définissent cette collaboration."
+      },
+      {
+        "text": "Le partenaire envoie un message au Canton.",
+        "correct": false,
+        "why": "La source est P1."
+      },
+      {
+        "text": "Deux couloirs du même processus sont reliés par séquence.",
+        "correct": false,
+        "why": "Deux participant et messageFlow sont définis."
+      },
+      {
+        "text": "P est une passerelle qui envoie un signal.",
+        "correct": false,
+        "why": "processRef désigne un processus."
+      }
+    ],
+    "title": "Deux participants"
+  },
+  {
+    "id": "xml-131",
+    "track": "xml",
+    "level": "intermediate",
+    "category": "Analyse de code",
+    "prompt": "Quelles affirmations sont vraies concernant cet extrait XML ?",
+    "answer": "F_NON est le flux par défaut. • La condition eligible est portée par F_OUI. • Si eligible est faux, le flux par défaut peut être choisi.",
+    "wrong": [],
+    "explanation": "",
+    "ref": "§ 10.6.2",
+    "visual": null,
+    "xml": "<bpmn:exclusiveGateway id=\"G\" default=\"F_NON\"/>\n<bpmn:sequenceFlow id=\"F_OUI\" sourceRef=\"G\" targetRef=\"A\">\n  <bpmn:conditionExpression xsi:type=\"bpmn:tFormalExpression\">eligible</bpmn:conditionExpression>\n</bpmn:sequenceFlow>\n<bpmn:sequenceFlow id=\"F_NON\" sourceRef=\"G\" targetRef=\"B\"/>",
+    "solutionVisual": null,
+    "kind": "statements",
+    "choices": [
+      {
+        "text": "F_NON est le flux par défaut.",
+        "correct": true,
+        "why": "default référence F_NON."
+      },
+      {
+        "text": "La condition eligible est portée par F_OUI.",
+        "correct": true,
+        "why": "conditionExpression est dans F_OUI."
+      },
+      {
+        "text": "Les deux sorties sont activées ensemble.",
+        "correct": false,
+        "why": "exclusiveGateway sélectionne une seule sortie."
+      },
+      {
+        "text": "Si eligible est faux, le flux par défaut peut être choisi.",
+        "correct": true,
+        "why": "Il est la voie de repli."
+      }
+    ],
+    "title": "Sélection exclusive et défaut"
+  },
+  {
+    "id": "xml-132",
+    "track": "xml",
+    "level": "intermediate",
+    "category": "Analyse de code",
+    "prompt": "Quelle description correspond à la logique décrite par cet extrait XML ?",
+    "answer": "La passerelle choisit A si eligible est vrai, sinon B par défaut.",
+    "wrong": [],
+    "explanation": "",
+    "ref": "§ 10.6.2",
+    "visual": null,
+    "xml": "<bpmn:exclusiveGateway id=\"G\" default=\"F_NON\"/>\n<bpmn:sequenceFlow id=\"F_OUI\" sourceRef=\"G\" targetRef=\"A\">\n  <bpmn:conditionExpression xsi:type=\"bpmn:tFormalExpression\">eligible</bpmn:conditionExpression>\n</bpmn:sequenceFlow>\n<bpmn:sequenceFlow id=\"F_NON\" sourceRef=\"G\" targetRef=\"B\"/>",
+    "solutionVisual": null,
+    "kind": "story",
+    "choices": [
+      {
+        "text": "La passerelle choisit A si eligible est vrai, sinon B par défaut.",
+        "correct": true,
+        "why": "Les références et la condition correspondent."
+      },
+      {
+        "text": "La passerelle active A et B dans tous les cas.",
+        "correct": false,
+        "why": "Elle est exclusive."
+      },
+      {
+        "text": "B est choisi uniquement si eligible est vrai.",
+        "correct": false,
+        "why": "La condition porte sur le flux de A."
+      },
+      {
+        "text": "Le processus attend un message avant de choisir.",
+        "correct": false,
+        "why": "Il ne s’agit pas d’une passerelle événementielle."
+      }
+    ],
+    "title": "Sélection exclusive et défaut"
+  },
+  {
+    "id": "xml-133",
+    "track": "xml",
+    "level": "intermediate",
+    "category": "Analyse de code",
+    "prompt": "Quelles affirmations sont vraies concernant cet extrait XML ?",
+    "answer": "S est un début message. • SIG et M sont des définitions distinctes. • L’extrait ne montre pas de flux entre S et T.",
+    "wrong": [],
+    "explanation": "",
+    "ref": "§ 10.5",
+    "visual": null,
+    "xml": "<bpmn:message id=\"M\" name=\"Dossier\"/>\n<bpmn:signal id=\"SIG\" name=\"Actualisation\"/>\n<bpmn:startEvent id=\"S\">\n  <bpmn:messageEventDefinition messageRef=\"M\"/>\n</bpmn:startEvent>\n<bpmn:intermediateThrowEvent id=\"T\">\n  <bpmn:signalEventDefinition signalRef=\"SIG\"/>\n</bpmn:intermediateThrowEvent>",
+    "solutionVisual": null,
+    "kind": "statements",
+    "choices": [
+      {
+        "text": "S est un début message.",
+        "correct": true,
+        "why": "messageEventDefinition est imbriqué dans startEvent."
+      },
+      {
+        "text": "T reçoit un signal.",
+        "correct": false,
+        "why": "intermediateThrowEvent émet."
+      },
+      {
+        "text": "SIG et M sont des définitions distinctes.",
+        "correct": true,
+        "why": "Deux éléments racine de types distincts."
+      },
+      {
+        "text": "L’extrait ne montre pas de flux entre S et T.",
+        "correct": true,
+        "why": "Aucun sequenceFlow n’est affiché."
+      }
+    ],
+    "title": "Événement message et signal"
+  },
+  {
+    "id": "xml-134",
+    "track": "xml",
+    "level": "intermediate",
+    "category": "Analyse de code",
+    "prompt": "Quelle description correspond à la logique décrite par cet extrait XML ?",
+    "answer": "Un début peut être déclenché par M, et T représente une émission de signal SIG. L’ordre entre eux ne peut pas être établi sans flux.",
+    "wrong": [],
+    "explanation": "",
+    "ref": "§ 10.5",
+    "visual": null,
+    "xml": "<bpmn:message id=\"M\" name=\"Dossier\"/>\n<bpmn:signal id=\"SIG\" name=\"Actualisation\"/>\n<bpmn:startEvent id=\"S\">\n  <bpmn:messageEventDefinition messageRef=\"M\"/>\n</bpmn:startEvent>\n<bpmn:intermediateThrowEvent id=\"T\">\n  <bpmn:signalEventDefinition signalRef=\"SIG\"/>\n</bpmn:intermediateThrowEvent>",
+    "solutionVisual": null,
+    "kind": "story",
+    "choices": [
+      {
+        "text": "Un début peut être déclenché par M, et T représente une émission de signal SIG. L’ordre entre eux ne peut pas être établi sans flux.",
+        "correct": true,
+        "why": "Les balises donnent les rôles, pas leur liaison."
+      },
+      {
+        "text": "S diffuse un signal, T reçoit le message.",
+        "correct": false,
+        "why": "Types et directions inversés."
+      },
+      {
+        "text": "S et T doivent se déclencher en même temps.",
+        "correct": false,
+        "why": "Aucun lien de contrôle n’est indiqué."
+      },
+      {
+        "text": "T est une fin de processus.",
+        "correct": false,
+        "why": "intermediateThrowEvent n’est pas endEvent."
+      }
+    ],
+    "title": "Événement message et signal"
+  },
+  {
+    "id": "xml-135",
+    "track": "xml",
+    "level": "expert",
+    "category": "Analyse de code",
+    "prompt": "Quelles affirmations sont vraies concernant cet extrait XML ?",
+    "answer": "Retrait est un sous-processus événementiel. • S est interruptif.",
+    "wrong": [],
+    "explanation": "",
+    "ref": "§ 10.3.5 ; 10.5.2",
+    "visual": null,
+    "xml": "<bpmn:subProcess id=\"Retrait\" triggeredByEvent=\"true\">\n  <bpmn:startEvent id=\"S\" isInterrupting=\"true\">\n    <bpmn:messageEventDefinition messageRef=\"M\"/>\n  </bpmn:startEvent>\n  <bpmn:userTask id=\"A\" name=\"Enregistrer le retrait\"/>\n  <bpmn:endEvent id=\"E\"/>\n  <bpmn:sequenceFlow id=\"F1\" sourceRef=\"S\" targetRef=\"A\"/>\n  <bpmn:sequenceFlow id=\"F2\" sourceRef=\"A\" targetRef=\"E\"/>\n</bpmn:subProcess>",
+    "solutionVisual": null,
+    "kind": "statements",
+    "choices": [
+      {
+        "text": "Retrait est un sous-processus événementiel.",
+        "correct": true,
+        "why": "triggeredByEvent=true."
+      },
+      {
+        "text": "S est interruptif.",
+        "correct": true,
+        "why": "isInterrupting=true."
+      },
+      {
+        "text": "Un flux de séquence externe doit entrer dans Retrait.",
+        "correct": false,
+        "why": "Un event subprocess ne possède pas de séquence entrante externe."
+      },
+      {
+        "text": "A est une tâche de service.",
+        "correct": false,
+        "why": "userTask est une tâche utilisateur."
+      }
+    ],
+    "title": "Gestionnaire événementiel"
+  },
+  {
+    "id": "xml-136",
+    "track": "xml",
+    "level": "expert",
+    "category": "Analyse de code",
+    "prompt": "Quelle description correspond à la logique décrite par cet extrait XML ?",
+    "answer": "Lorsqu’un message M est capté dans le périmètre actif, il interrompt celui-ci, lance la tâche d’enregistrement et atteint la fin interne.",
+    "wrong": [],
+    "explanation": "",
+    "ref": "§ 10.3.5 ; 10.5.2",
+    "visual": null,
+    "xml": "<bpmn:subProcess id=\"Retrait\" triggeredByEvent=\"true\">\n  <bpmn:startEvent id=\"S\" isInterrupting=\"true\">\n    <bpmn:messageEventDefinition messageRef=\"M\"/>\n  </bpmn:startEvent>\n  <bpmn:userTask id=\"A\" name=\"Enregistrer le retrait\"/>\n  <bpmn:endEvent id=\"E\"/>\n  <bpmn:sequenceFlow id=\"F1\" sourceRef=\"S\" targetRef=\"A\"/>\n  <bpmn:sequenceFlow id=\"F2\" sourceRef=\"A\" targetRef=\"E\"/>\n</bpmn:subProcess>",
+    "solutionVisual": null,
+    "kind": "story",
+    "choices": [
+      {
+        "text": "Lorsqu’un message M est capté dans le périmètre actif, il interrompt celui-ci, lance la tâche d’enregistrement et atteint la fin interne.",
+        "correct": true,
+        "why": "Le début interruptif et les deux flux internes donnent ce comportement."
+      },
+      {
+        "text": "Le retrait est un appel à un modèle externe.",
+        "correct": false,
+        "why": "subProcess est local."
+      },
+      {
+        "text": "L’enregistrement démarre à chaque achèvement normal du parent.",
+        "correct": false,
+        "why": "Le déclencheur est le message."
+      },
+      {
+        "text": "Le parent se poursuit nécessairement en parallèle.",
+        "correct": false,
+        "why": "Le début est interruptif."
+      }
+    ],
+    "title": "Gestionnaire événementiel"
+  },
+  {
+    "id": "xml-137",
+    "track": "xml",
+    "level": "expert",
+    "category": "Analyse de code",
+    "prompt": "Quelles affirmations sont vraies concernant cet extrait XML ?",
+    "answer": "Capture est attaché à Reservation. • Liberer est marqué comme compensation. • Emettre cible Reservation.",
+    "wrong": [],
+    "explanation": "",
+    "ref": "§ 10.5 ; 10.7",
+    "visual": null,
+    "xml": "<bpmn:task id=\"Reservation\"/>\n<bpmn:boundaryEvent id=\"Capture\" attachedToRef=\"Reservation\">\n  <bpmn:compensateEventDefinition/>\n</bpmn:boundaryEvent>\n<bpmn:task id=\"Liberer\" isForCompensation=\"true\"/>\n<bpmn:association id=\"Assoc\" sourceRef=\"Capture\" targetRef=\"Liberer\"\n                  associationDirection=\"One\"/>\n<bpmn:intermediateThrowEvent id=\"Emettre\">\n  <bpmn:compensateEventDefinition activityRef=\"Reservation\"/>\n</bpmn:intermediateThrowEvent>",
+    "solutionVisual": null,
+    "kind": "statements",
+    "choices": [
+      {
+        "text": "Capture est attaché à Reservation.",
+        "correct": true,
+        "why": "attachedToRef le déclare."
+      },
+      {
+        "text": "Liberer est marqué comme compensation.",
+        "correct": true,
+        "why": "isForCompensation=true."
+      },
+      {
+        "text": "Assoc est un flux de séquence.",
+        "correct": false,
+        "why": "association ne contrôle pas un jeton."
+      },
+      {
+        "text": "Emettre cible Reservation.",
+        "correct": true,
+        "why": "activityRef=Reservation."
+      }
+    ],
+    "title": "Compensation ciblée"
+  },
+  {
+    "id": "xml-138",
+    "track": "xml",
+    "level": "expert",
+    "category": "Analyse de code",
+    "prompt": "Quelle description correspond à la logique décrite par cet extrait XML ?",
+    "answer": "Une demande de compensation de Reservation peut déclencher Liberer, si Reservation a été achevée et est éligible.",
+    "wrong": [],
+    "explanation": "",
+    "ref": "§ 10.5 ; 10.7",
+    "visual": null,
+    "xml": "<bpmn:task id=\"Reservation\"/>\n<bpmn:boundaryEvent id=\"Capture\" attachedToRef=\"Reservation\">\n  <bpmn:compensateEventDefinition/>\n</bpmn:boundaryEvent>\n<bpmn:task id=\"Liberer\" isForCompensation=\"true\"/>\n<bpmn:association id=\"Assoc\" sourceRef=\"Capture\" targetRef=\"Liberer\"\n                  associationDirection=\"One\"/>\n<bpmn:intermediateThrowEvent id=\"Emettre\">\n  <bpmn:compensateEventDefinition activityRef=\"Reservation\"/>\n</bpmn:intermediateThrowEvent>",
+    "solutionVisual": null,
+    "kind": "story",
+    "choices": [
+      {
+        "text": "Une demande de compensation de Reservation peut déclencher Liberer, si Reservation a été achevée et est éligible.",
+        "correct": true,
+        "why": "Le lien et les définitions explicites identifient le correctif."
+      },
+      {
+        "text": "Liberer se déclenche systématiquement avant la réservation.",
+        "correct": false,
+        "why": "Ce n’est pas un flux ordinaire."
+      },
+      {
+        "text": "Le jeton remonte les séquences et restaure toutes les données.",
+        "correct": false,
+        "why": "La compensation n’est pas un retour arrière automatique."
+      },
+      {
+        "text": "Capture transmet un message à une autre piscine.",
+        "correct": false,
+        "why": "C’est une capture de compensation."
+      }
+    ],
+    "title": "Compensation ciblée"
+  }
+]

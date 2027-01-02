@@ -1,4 +1,4 @@
-# BPMN Quiz — version 5
+# BPMN Quiz — version 6
 
 Application statique en français, fondée sur la notation BPMN 2.0.2.
 
@@ -58,3 +58,9 @@ data/processus.json              Géométrie des 15 processus complets
 - Les parcours sont statiques et ne mémorisent pas les scores entre les visites.
 
 Référence normative : [OMG BPMN 2.0.2](https://www.omg.org/spec/BPMN/2.0.2/). Les fragments XML pédagogiques peuvent omettre des déclarations d'espaces de noms ou des éléments voisins.
+
+## Identité visuelle
+
+Thème adapté à partir de la palette et de la typographie publiques du site www.vs.ch. Le fichier assets/logo-canton-valais.svg reprend le SVG original du composant public https://www.vs.ch/o/vs-cdn/webcomponents/svg-standart-logo.js, avec les couleurs par défaut. La police Source Sans 3 est distribuée sous licence OFL (assets/OFL.txt).
+
+Le quiz demeure un outil d’entraînement indépendant : vérifier les conditions d’utilisation du logo cantonal avant une publication publique.
